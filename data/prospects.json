@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-11-18",
+ "miseAJour": "2026-11-23",
  "territoire": "Estrie (Cantons-de-l'Est), Centre-du-Québec, Mauricie, Lanaudière, Montérégie, Chaudière-Appalaches, Laurentides, Québec, Montréal, Laval, et depuis novembre 2026 : Abitibi-Témiscamingue, Nord-du-Québec, Côte-Nord, Saguenay–Lac-Saint-Jean et Bas-Saint-Laurent",
  "entreprises": [
   {
@@ -7970,7 +7970,7 @@
    "nom": "Concept Store Fixtures",
    "region": "Lanaudière",
    "ville": "Repentigny",
-   "secteur": "À préciser",
+   "secteur": "Transport et logistique",
    "decouvert": "2026-10-27",
    "taille": "",
    "type": "Privé",
@@ -7980,7 +7980,8 @@
     "Taille à confirmer (probablement une PME)",
     "Recrute des profils spécialisés (Finance et comptabilité)",
     "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-10-27"
-   ]
+   ],
+   "secteurAuto": true
   },
   {
    "id": "beaulieu-international-group",
@@ -19820,6 +19821,442 @@
     "Recrute des profils spécialisés (Ingénierie et production)",
     "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-11-18"
    ]
+  },
+  {
+   "id": "caoutchoucs-et-plastiques-falpaco",
+   "nom": "caoutchoucs et plastiques Falpaco",
+   "region": "Montérégie",
+   "ville": "Granby",
+   "secteur": "Manufacturier",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "kezber",
+   "nom": "KEZBER",
+   "region": "Estrie",
+   "ville": "Magog",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "durocher-international",
+   "nom": "DUROCHER INTERNATIONAL",
+   "region": "Centre-du-Québec",
+   "ville": "Saint-Félix-de-Kingsey",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ressources humaines)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ressources humaines), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "lixm-entrepreneur-general",
+   "nom": "Lixm Entrepreneur Général",
+   "region": "Mauricie",
+   "ville": "Trois-Rivières",
+   "secteur": "Construction et génie-conseil",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "sml-inox",
+   "nom": "SML Inox",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Approvisionnement et logistique)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Approvisionnement et logistique), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "opsun-systems",
+   "nom": "Opsun Systems",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "Énergie",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Génie mécanique)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Génie mécanique), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "grantek-systems-integration",
+   "nom": "Grantek Systems Integration",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "base-camp-connect",
+   "nom": "Base Camp Connect",
+   "region": "Chaudière-Appalaches",
+   "ville": "Lévis",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "pyrovac",
+   "nom": "Pyrovac",
+   "region": "Chaudière-Appalaches",
+   "ville": "Saint-Lambert-de-Lauzon",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Génie mécanique)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Génie mécanique), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "nedco",
+   "nom": "Nedco",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "sidcan",
+   "nom": "Sidcan",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "Construction et génie-conseil",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Gestion de projets), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "mid-day-squares",
+   "nom": "Mid-Day Squares",
+   "region": "Montréal",
+   "ville": "Lachine",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Approvisionnement et logistique)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Approvisionnement et logistique), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "taghleef-industries-canada",
+   "nom": "Taghleef Industries Canada",
+   "region": "Montérégie",
+   "ville": "Varennes",
+   "secteur": "Manufacturier",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction, Qualité, maintenance et SST)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Direction, Qualité, maintenance et SST), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "sivaco-quebec",
+   "nom": "Sivaco Quebec",
+   "region": "Montérégie",
+   "ville": "Marieville",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "bellus-construction",
+   "nom": "Bellus Construction",
+   "region": "Montérégie",
+   "ville": "Delson",
+   "secteur": "Construction et génie-conseil",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "pyradia",
+   "nom": "Pyradia",
+   "region": "Montérégie",
+   "ville": "Saint-Hubert",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Génie mécanique)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Génie mécanique), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "synerco-isolation",
+   "nom": "Synerco Isolation",
+   "region": "Estrie",
+   "ville": "Sherbrooke",
+   "secteur": "Construction et génie-conseil",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "bourassa-bosquet-bachand",
+   "nom": "BOURASSA BOSQUET BACHAND",
+   "region": "Lanaudière",
+   "ville": "Terrebonne",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "lmi-le-materiel-industriel-ltee",
+   "nom": "LMI (Le Matériel Industriel Ltée)",
+   "region": "Montérégie",
+   "ville": "Rougemont",
+   "secteur": "Manufacturier",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "tbc-fabrication",
+   "nom": "TBC Fabrication",
+   "region": "Montérégie",
+   "ville": "Saint-Jean-sur-Richelieu",
+   "secteur": "Manufacturier",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Qualité, maintenance et SST)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Qualité, maintenance et SST), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "sinope-technologies",
+   "nom": "Sinope Technologies",
+   "region": "Montérégie",
+   "ville": "Saint-Jean-sur-Richelieu",
+   "secteur": "Construction et génie-conseil",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Génie mécanique)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Génie mécanique), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "sopiar-gestion-sportive",
+   "nom": "Sopiar gestion sportive",
+   "region": "Montérégie",
+   "ville": "Sainte-Julie",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "goliathtech",
+   "nom": "GoliathTech",
+   "region": "Estrie",
+   "ville": "Magog",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "pyrotek",
+   "nom": "Pyrotek",
+   "region": "Centre-du-Québec",
+   "ville": "Drummondville",
+   "secteur": "À préciser",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-11-23"
+   ]
+  },
+  {
+   "id": "granby-industries",
+   "nom": "Granby Industries",
+   "region": "Montérégie",
+   "ville": "Cowansville",
+   "secteur": "Manufacturier",
+   "decouvert": "2026-11-23",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Génie mécanique)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Génie mécanique), découverte le 2026-11-23"
+   ],
+   "secteurAuto": true
   }
  ]
 }

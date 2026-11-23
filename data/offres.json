@@ -1,6 +1,6 @@
 {
  "tournee": {
-  "date": "2026-11-18T13:29:00-04:00",
+  "date": "2026-11-23T10:23:00-04:00",
   "regions": "Abitibi-Témiscamingue, Bas-Saint-Laurent, Capitale-Nationale, Centre-du-Québec, Chaudière-Appalaches, Côte-Nord, Estrie, Lanaudière, Laurentides, Laval, Mauricie, Montréal, Montérégie, Saguenay–Lac-Saint-Jean · offres des 60 derniers jours",
   "sources": [
    "Indeed",
@@ -73,6 +73,1316 @@
   }
  },
  "offres": [
+  {
+   "id": "li-4469253154",
+   "titre": "Chef.fe Automatisation intelligente (RPA et IA)",
+   "entreprise": "Lassonde",
+   "lieu": "Rougemont, QC",
+   "region": "Montérégie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-23T09:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4469253154/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4469253154/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "jb-5fa41994d1b748f8",
+   "titre": "Chargé(e) de projets procédés papetiers",
+   "entreprise": "Cascades",
+   "lieu": "Kingsey Falls, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-22T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=5fa41994d1b748f8",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=5fa41994d1b748f8"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4485103993/"
+    }
+   ],
+   "premiereVue": "2026-11-01",
+   "vuLe": "2026-11-23",
+   "secteur": "Pâtes, papiers et forêt"
+  },
+  {
+   "id": "li-4485111338",
+   "titre": "Ingénieur(e) spécialisé(e) en moyenne et haute tension",
+   "entreprise": "WSP au Canada",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4485111338/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4485111338/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4493361773",
+   "titre": "Quality Manager / Responsable qualité",
+   "entreprise": "caoutchoucs et plastiques Falpaco",
+   "lieu": "Granby, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493361773/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493361773/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4458330438",
+   "titre": "Directeur(trice) – Mécanique et tuyauterie - Industriel et minier",
+   "entreprise": "WSP au Canada",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4458330438/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4458330438/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-1648939fdcefdabb",
+   "titre": "Spécialiste électrique, chargé de projet",
+   "entreprise": "Ball Corporation",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-21T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=1648939fdcefdabb",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=1648939fdcefdabb"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4485394859/"
+    }
+   ],
+   "premiereVue": "2026-10-29",
+   "vuLe": "2026-11-23",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4493202319",
+   "titre": "Ingénieur vision artificielle",
+   "entreprise": "GE Aerospace",
+   "lieu": "Bromont, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-21T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493202319/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493202319/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4492993809",
+   "titre": "Chargé·e de projets service technique",
+   "entreprise": "Machinex",
+   "lieu": "Plessisville, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-21T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492993809/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492993809/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4492872395",
+   "titre": "Directeur(trice) des ventes",
+   "entreprise": "KEZBER",
+   "lieu": "Magog, QC",
+   "region": "Estrie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-21T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492872395/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492872395/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4485379495",
+   "titre": "Analyste financier·ère - Prix de revient et performance financière",
+   "entreprise": "Soucy",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-21T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4485379495/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4485379495/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4467766668",
+   "titre": "Ingénieur(e) surveillant(e) - Sites miniers",
+   "entreprise": "WSP au Canada",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4467766668/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4467766668/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4482708680",
+   "titre": "Scientifique spécialisé(e) en gravure sèche",
+   "entreprise": "Anyon Systems",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4482708680/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4482708680/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23"
+  },
+  {
+   "id": "li-4491927040",
+   "titre": "Spécialiste gestion de projets et fiabilité",
+   "entreprise": "Sanimax",
+   "lieu": "Drummondville, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491927040/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491927040/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "li-4491356629",
+   "titre": "Ingénieur/scientifique en procédés de métallisation",
+   "entreprise": "Teledyne Technologies Incorporated",
+   "lieu": "Bromont, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491356629/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491356629/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4492707731",
+   "titre": "Directrice principale ou directeur principal électricité industrielle",
+   "entreprise": "CIMA+",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492707731/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492707731/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4491909798",
+   "titre": "Directeur(trice) de l'excellence opérationnelle",
+   "entreprise": "Sanimax",
+   "lieu": "Drummondville, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Direction",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491909798/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491909798/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "jb-90f5e9be578a0618",
+   "titre": "Directeur(rice) Maintenance - flotte de Transport",
+   "entreprise": "Cascades",
+   "lieu": "Kingsey Falls, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Qualité, maintenance et SST",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=90f5e9be578a0618",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=90f5e9be578a0618"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Pâtes, papiers et forêt"
+  },
+  {
+   "id": "jb-4f349aa5413a7b50",
+   "titre": "Directeur(trice) des ressources humaines",
+   "entreprise": "DUROCHER INTERNATIONAL",
+   "lieu": "Saint-Félix-de-Kingsey, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=4f349aa5413a7b50",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=4f349aa5413a7b50"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-1cfc9924512491e2",
+   "titre": "Contrôleur(euse) comptable",
+   "entreprise": "Lixm Entrepreneur Général",
+   "lieu": "Trois-Rivières, QC",
+   "region": "Mauricie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=1cfc9924512491e2",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=1cfc9924512491e2"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-67a15c0fc97f201c",
+   "titre": "Ingénieur(e) mécanique / Concepteur(trice) mécanique",
+   "entreprise": "FICODIS",
+   "lieu": "Lévis, QC",
+   "region": "Chaudière-Appalaches",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=67a15c0fc97f201c",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=67a15c0fc97f201c"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-ab504cb9a955def0",
+   "titre": "Responsable approvisionnement",
+   "entreprise": "SML Inox",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Approvisionnement et logistique",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=ab504cb9a955def0",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=ab504cb9a955def0"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-f4bb760e46e501b2",
+   "titre": "Chargé de projets corporatif",
+   "entreprise": "GROUPE BISCUITS LECLERC",
+   "lieu": "Saint-Augustin-de-Desmaures, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=f4bb760e46e501b2",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=f4bb760e46e501b2"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "jb-8fac9c4e3a1584b7",
+   "titre": "Ingénieur.e mécanique - Chargé.e de projets solaires",
+   "entreprise": "Opsun Systems",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=8fac9c4e3a1584b7",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=8fac9c4e3a1584b7"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Énergie"
+  },
+  {
+   "id": "jb-4f66009e2448998f",
+   "titre": "Directeur(trice) du service",
+   "entreprise": "Theetge Honda",
+   "lieu": "Boischatel, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Direction",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=4f66009e2448998f",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=4f66009e2448998f"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-90037c162afe0530",
+   "titre": "Gestionnaire de projet (Project Manager)",
+   "entreprise": "Grantek Systems Integration",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=90037c162afe0530",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=90037c162afe0530"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Télétravail",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-610e94e221d608b3",
+   "titre": "Ingénieur(e) développement de produit",
+   "entreprise": "Base Camp Connect",
+   "lieu": "Lévis, QC",
+   "region": "Chaudière-Appalaches",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=610e94e221d608b3",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=610e94e221d608b3"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-bc16169291bc736e",
+   "titre": "Ingénieur mécanique intermédiaire - R&D",
+   "entreprise": "Pyrovac",
+   "lieu": "Saint-Lambert-de-Lauzon, QC",
+   "region": "Chaudière-Appalaches",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=bc16169291bc736e",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=bc16169291bc736e"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-e37c898d13103bef",
+   "titre": "Responsable de l'ingénierie de fabrication / Manufacturing Engineering",
+   "entreprise": "Smardt",
+   "lieu": "Dorval, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=e37c898d13103bef",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=e37c898d13103bef"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-44917432a75cf47e",
+   "titre": "Directeur régional",
+   "entreprise": "Nedco",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Direction",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=44917432a75cf47e",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=44917432a75cf47e"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-b9eacb4295168a28",
+   "titre": "Chargé(e) de projets",
+   "entreprise": "Sidcan",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=b9eacb4295168a28",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=b9eacb4295168a28"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-b5e1ce342ecded5b",
+   "titre": "Estimateur(trice) senior",
+   "entreprise": "Sidcan",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=b5e1ce342ecded5b",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=b5e1ce342ecded5b"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-0d5a6182c6e6e0fe",
+   "titre": "Head of Supply Chain / Directeur(trice) de la chaîne d'approvisionnement",
+   "entreprise": "Mid-Day Squares",
+   "lieu": "Lachine, QC",
+   "region": "Montréal",
+   "domaine": "Approvisionnement et logistique",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=0d5a6182c6e6e0fe",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=0d5a6182c6e6e0fe"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-6b2e4d71968c8871",
+   "titre": "Ingénieur fiabilité mécanique",
+   "entreprise": "Taghleef Industries Canada",
+   "lieu": "Varennes, QC",
+   "region": "Montérégie",
+   "domaine": "Qualité, maintenance et SST",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=6b2e4d71968c8871",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=6b2e4d71968c8871"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-2acbd0c4af2165fd",
+   "titre": "Planificateur et acheteur de matières premières",
+   "entreprise": "Taghleef Industries Canada",
+   "lieu": "Varennes, QC",
+   "region": "Montérégie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=2acbd0c4af2165fd",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=2acbd0c4af2165fd"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-4365bfdf66cfd3cd",
+   "titre": "Assistant(e) contrôleur(euse)",
+   "entreprise": "Sivaco Quebec",
+   "lieu": "Marieville, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=4365bfdf66cfd3cd",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=4365bfdf66cfd3cd"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-502af1d29d369895",
+   "titre": "Ingénieur(e) génie civil",
+   "entreprise": "Proman Canada",
+   "lieu": "Bromont, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=502af1d29d369895",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=502af1d29d369895"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-448d0f775a86dad3",
+   "titre": "Gestionnaire de projets commercial",
+   "entreprise": "Laboratoires Confab",
+   "lieu": "Saint-Hubert, QC",
+   "region": "Montérégie",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=448d0f775a86dad3",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=448d0f775a86dad3"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-bb8f01034246a5eb",
+   "titre": "Chargé(e) de projets en automatisation",
+   "entreprise": "Laboratoires Confab",
+   "lieu": "Saint-Hubert, QC",
+   "region": "Montérégie",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=bb8f01034246a5eb",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=bb8f01034246a5eb"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-60895445acc6af36",
+   "titre": "Contrôleur(euse) financier(ère), CPA",
+   "entreprise": "Bellus Construction",
+   "lieu": "Delson, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=60895445acc6af36",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=60895445acc6af36"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-cc975d6afcd5789d",
+   "titre": "Ingénieur mécanique – Chargé de projet",
+   "entreprise": "Pyradia",
+   "lieu": "Saint-Hubert, QC",
+   "region": "Montérégie",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=cc975d6afcd5789d",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=cc975d6afcd5789d"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-60fa6ee5a2b825f8",
+   "titre": "Gestionnaire de l'ingénierie électrique",
+   "entreprise": "Evapco Systems LMP",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Direction",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=60fa6ee5a2b825f8",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=60fa6ee5a2b825f8"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-ae0837fc1161d0a4",
+   "titre": "Chargé de projet - Automatisation et amélioration continue",
+   "entreprise": "PPD Group",
+   "lieu": "Waterville, QC",
+   "region": "Estrie",
+   "domaine": "Opérations et production",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=ae0837fc1161d0a4",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=ae0837fc1161d0a4"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-f899cf3df7cb84e3",
+   "titre": "Estimateur(trice) – Isolation industrielle et échafaudage",
+   "entreprise": "Synerco Isolation",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=f899cf3df7cb84e3",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=f899cf3df7cb84e3"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-18640b4fab68b988",
+   "titre": "Généraliste en ressources humaines",
+   "entreprise": "Société de Chaudières Indeck",
+   "lieu": "Saint-Hyacinthe, QC",
+   "region": "Montérégie",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=18640b4fab68b988",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=18640b4fab68b988"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-acf93b54ff6c6f18",
+   "titre": "Directeur ou directrice des finances",
+   "entreprise": "Mallette",
+   "lieu": "Trois-Rivières, QC",
+   "region": "Mauricie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=acf93b54ff6c6f18",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=acf93b54ff6c6f18"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Services financiers et professionnels"
+  },
+  {
+   "id": "jb-1231361141df72d6",
+   "titre": "Chef de service achats et logistique",
+   "entreprise": "Concept Store Fixtures",
+   "lieu": "Repentigny, QC",
+   "region": "Lanaudière",
+   "domaine": "Approvisionnement et logistique",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=1231361141df72d6",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=1231361141df72d6"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Transport et logistique"
+  },
+  {
+   "id": "jb-db49a5483ed4a940",
+   "titre": "Chargé(e) de projets",
+   "entreprise": "BOURASSA BOSQUET BACHAND",
+   "lieu": "Terrebonne, QC",
+   "region": "Lanaudière",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=db49a5483ed4a940",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=db49a5483ed4a940"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-8c426b0b4094b6b7",
+   "titre": "Chargé(e) de projet en ingénierie",
+   "entreprise": "Les Aciers Régifab",
+   "lieu": "Saint-Joseph-de-Sorel, QC",
+   "region": "Montérégie",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=8c426b0b4094b6b7",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=8c426b0b4094b6b7"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-153b29a11beaca34",
+   "titre": "Analyste sénior des systèmes financiers",
+   "entreprise": "Keolis Canada",
+   "lieu": "Terrebonne, QC",
+   "region": "Lanaudière",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=153b29a11beaca34",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=153b29a11beaca34"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-886c9bde4560f301",
+   "titre": "Chef.fe comptable",
+   "entreprise": "SECCAN",
+   "lieu": "Boucherville, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=886c9bde4560f301",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=886c9bde4560f301"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-2c9e85472b04b894",
+   "titre": "Chef comptable",
+   "entreprise": "LMI (Le Matériel Industriel Ltée)",
+   "lieu": "Rougemont, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=2c9e85472b04b894",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=2c9e85472b04b894"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-715127f226ad99a6",
+   "titre": "Conseiller(ère) planification et performance financière (FP&A)",
+   "entreprise": "Unimax",
+   "lieu": "Boucherville, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=715127f226ad99a6",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=715127f226ad99a6"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-ec66a295d347ee14",
+   "titre": "Coordonnateur des ressources humaines & SST",
+   "entreprise": "TBC Fabrication",
+   "lieu": "Saint-Jean-sur-Richelieu, QC",
+   "region": "Montérégie",
+   "domaine": "Qualité, maintenance et SST",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=ec66a295d347ee14",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=ec66a295d347ee14"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-3cb66abf176b2e06",
+   "titre": "Chargé(e) de projets HVAC / CVAC",
+   "entreprise": "Sinope Technologies",
+   "lieu": "Saint-Jean-sur-Richelieu, QC",
+   "region": "Montérégie",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=3cb66abf176b2e06",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=3cb66abf176b2e06"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-8290a5d8e00559f3",
+   "titre": "Comptable senior (CPA)",
+   "entreprise": "Gestion Prona",
+   "lieu": "La Prairie, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=8290a5d8e00559f3",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=8290a5d8e00559f3"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-f6ec864ecf08b3f4",
+   "titre": "Contrôleur(euse)",
+   "entreprise": "Sopiar gestion sportive",
+   "lieu": "Sainte-Julie, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=f6ec864ecf08b3f4",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=f6ec864ecf08b3f4"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "li-4474412962",
+   "titre": "Industrial Engineer",
+   "entreprise": "BRP",
+   "lieu": "Valcourt, QC",
+   "region": "Estrie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-19T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4474412962/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4474412962/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4491300637",
+   "titre": "Concepteur mécanique / Conceptrice mécanique",
+   "entreprise": "Micro Bird",
+   "lieu": "Drummondville, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-19T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491300637/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491300637/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23"
+  },
+  {
+   "id": "li-4402018419",
+   "titre": "Contrôleur financier",
+   "entreprise": "GoliathTech",
+   "lieu": "Magog, QC",
+   "region": "Estrie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-19T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4402018419/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4402018419/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "jb-2c937f3d73eb1e6c",
+   "titre": "Ingénieur électrique – Développement de produits",
+   "entreprise": "Merkur",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-18T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=2c937f3d73eb1e6c",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=2c937f3d73eb1e6c"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491767326/"
+    }
+   ],
+   "premiereVue": "2026-10-28",
+   "vuLe": "2026-11-23",
+   "autresLieux": [
+    "Valcourt, QC",
+    "Granby, QC"
+   ],
+   "autresRegions": [
+    "Montérégie"
+   ]
+  },
+  {
+   "id": "jb-be4f54fc5e1749a8",
+   "titre": "Ingénieur systèmes embarqués",
+   "entreprise": "Merkur",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-18T10:23:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=be4f54fc5e1749a8",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=be4f54fc5e1749a8"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491750959/"
+    }
+   ],
+   "premiereVue": "2026-10-14",
+   "vuLe": "2026-11-23",
+   "autresLieux": [
+    "Valcourt, QC"
+   ]
+  },
+  {
+   "id": "li-4491753922",
+   "titre": "Ingénieur calibration moteur",
+   "entreprise": "Merkur",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-18T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491753922/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491753922/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23"
+  },
+  {
+   "id": "li-4491584826",
+   "titre": "Ingénieur de projet industriel",
+   "entreprise": "PROMAN Canada",
+   "lieu": "Drummondville, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-18T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491584826/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491584826/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23"
+  },
+  {
+   "id": "li-4491782256",
+   "titre": "Ingénieure ou ingénieur intermédiaire, Électricité industrielle",
+   "entreprise": "EXP",
+   "lieu": "Drummondville, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-18T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491782256/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491782256/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4492014407",
+   "titre": "Superviseur.e planification et entretien technique",
+   "entreprise": "Aliments Krispy Kernels",
+   "lieu": "Warwick, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-18T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492014407/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492014407/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "li-4492040183",
+   "titre": "Analyste performance financière et coût de revient",
+   "entreprise": "Pyrotek",
+   "lieu": "Drummondville, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-18T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492040183/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492040183/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23"
+  },
   {
    "id": "li-4477637101",
    "titre": "Maintenance Specialist",
@@ -203,6 +1513,83 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4469003867",
+   "titre": "Chargé.e de projet-concepteur.rice en intégration de produit",
+   "entreprise": "TENCO",
+   "lieu": "Saint-Valérien-de-Milton, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-17T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4469003867/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4469003867/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4490652654",
+   "titre": "Spécialiste technique – CVCA / HVAC",
+   "entreprise": "Granby Industries",
+   "lieu": "Cowansville, QC",
+   "region": "Montérégie",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-17T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4490652654/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4490652654/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "modalite": "Hybride",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4490134306",
+   "titre": "Superviseur(e) de maintenance",
+   "entreprise": "Cascades",
+   "lieu": "Kingsey Falls, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-17T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4490134306/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4490134306/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
+   "secteur": "Pâtes, papiers et forêt"
+  },
+  {
+   "id": "li-4490937840",
+   "titre": "Conseiller ou conseillère sénior en ressources humaines",
+   "entreprise": "BHS Composites",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-17T10:23:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4490937840/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4490937840/"
+    }
+   ],
+   "premiereVue": "2026-11-23",
+   "vuLe": "2026-11-23",
    "secteur": "Manufacturier"
   },
   {
@@ -397,6 +1784,28 @@
    "secteur": "Mines et métallurgie"
   },
   {
+   "id": "li-4490904136",
+   "titre": "Analyste financier",
+   "entreprise": "Luxnor",
+   "lieu": "Boucherville, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-16T13:46:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4490904136/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4490904136/"
+    },
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=8d2fc66aa02572b5"
+    }
+   ],
+   "premiereVue": "2026-11-17",
+   "vuLe": "2026-11-23"
+  },
+  {
    "id": "li-4490104221",
    "titre": "Directeur des finances et de l'administration",
    "entreprise": "Les Gicleurs FF (1981)",
@@ -412,27 +1821,9 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17",
+   "vuLe": "2026-11-23",
    "modalite": "Hybride",
    "secteur": "Construction et génie-conseil"
-  },
-  {
-   "id": "li-4490904136",
-   "titre": "Analyste financier",
-   "entreprise": "Luxnor",
-   "lieu": "Boucherville, QC",
-   "region": "Montérégie",
-   "domaine": "Finance et comptabilité",
-   "publieLe": "2026-11-16T13:46:00-04:00",
-   "urlOffre": "https://www.linkedin.com/jobs/view/4490904136/",
-   "sources": [
-    {
-     "nom": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4490904136/"
-    }
-   ],
-   "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17"
   },
   {
    "id": "li-4490909274",
@@ -544,7 +1935,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Transport et logistique"
   },
   {
@@ -564,7 +1955,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-8042a4a6223aa2eb",
@@ -583,7 +1974,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-3d463ec0f4a893af",
@@ -602,7 +1993,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Agroalimentaire"
   },
   {
@@ -622,7 +2013,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Agroalimentaire"
   },
   {
@@ -642,7 +2033,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Santé et pharma"
   },
   {
@@ -662,7 +2053,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Transport et logistique"
   },
   {
@@ -682,7 +2073,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -703,7 +2094,7 @@
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -724,7 +2115,7 @@
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -743,8 +2134,8 @@
     }
    ],
    "premiereVue": "2026-11-18",
-   "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours"
+   "vuLe": "2026-11-23",
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-91c0a8bf4734ffe4",
@@ -764,7 +2155,7 @@
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -784,7 +2175,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -804,7 +2195,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-c42d6b8c665b63c2",
@@ -823,7 +2214,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -843,7 +2234,7 @@
    ],
    "premiereVue": "2026-11-18",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "li-4410775710",
@@ -1090,7 +2481,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-76d92c9ad12e2940",
@@ -1109,7 +2500,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-a11064cf79632d90",
@@ -1128,7 +2519,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1148,7 +2539,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-1eb42c40efade7e5",
@@ -1166,9 +2557,10 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
-   "secteur": "Construction et génie-conseil"
+   "vuLe": "2026-11-23",
+   "dateApprox": "Plus de 7 jours",
+   "secteur": "Construction et génie-conseil",
+   "modalite": "Hybride"
   },
   {
    "id": "jb-e8a5b49f1f5d72d3",
@@ -1187,7 +2579,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1207,7 +2599,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-a6c8a0bc895578a5",
@@ -1226,7 +2618,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -1246,7 +2638,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-c1eb50b509c9b693",
@@ -1265,7 +2657,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-83c4d7a96a2c00a6",
@@ -1283,9 +2675,9 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17",
+   "vuLe": "2026-11-23",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Pâtes, papiers et forêt"
   },
   {
@@ -1306,7 +2698,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Télétravail",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -1326,7 +2718,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1346,7 +2738,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-52162845095f6a58",
@@ -1366,7 +2758,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -1386,7 +2778,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-f5a6a423991aff7b",
@@ -1405,7 +2797,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-d7c68675d99edc4a",
@@ -1424,7 +2816,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Agroalimentaire"
   },
   {
@@ -1444,7 +2836,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-8650c3a88c411524",
@@ -1462,8 +2854,8 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "vuLe": "2026-11-23",
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-b2f358d172212c3d",
@@ -1483,7 +2875,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-ac7416a9399845bc",
@@ -1502,7 +2894,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-c7456ffb693dc221",
@@ -1521,7 +2913,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1542,7 +2934,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1562,7 +2954,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-36da8cc677dfe97c",
@@ -1581,7 +2973,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-5f29874a0854e732",
@@ -1600,7 +2992,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-28a0ffefb1e72440",
@@ -1620,7 +3012,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -1640,7 +3032,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1660,7 +3052,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-6a9ba25af5a94bb6",
@@ -1678,9 +3070,9 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17",
+   "vuLe": "2026-11-23",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Santé et pharma"
   },
   {
@@ -1700,7 +3092,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-18",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-df4811982c38c9ff",
@@ -1720,7 +3112,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Télétravail",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Transport et logistique"
   },
   {
@@ -1741,7 +3133,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1761,7 +3153,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Agroalimentaire"
   },
   {
@@ -1781,7 +3173,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Aérospatiale"
   },
   {
@@ -1801,7 +3193,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-d917aaccc094104e",
@@ -1820,7 +3212,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1841,7 +3233,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-19725e0a97f61056",
@@ -1860,7 +3252,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1880,7 +3272,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -1900,7 +3292,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -1920,7 +3312,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-19b3d46a8dd41e90",
@@ -1940,7 +3332,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Télétravail",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -1960,7 +3352,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-7aae133d4f0adb72",
@@ -1979,7 +3371,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Manufacturier"
   },
   {
@@ -1999,7 +3391,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-8f8acfba6d67930a",
@@ -2019,7 +3411,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-77f198e94246f02a",
@@ -2039,7 +3431,7 @@
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
    "modalite": "Hybride",
-   "dateApprox": "Moins de 7 jours",
+   "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
   },
   {
@@ -2059,7 +3451,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-c0737459f810abe8",
@@ -2078,7 +3470,7 @@
    ],
    "premiereVue": "2026-11-17",
    "vuLe": "2026-11-17",
-   "dateApprox": "Moins de 7 jours"
+   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "li-4490739271",
@@ -2120,7 +3512,7 @@
     }
    ],
    "premiereVue": "2026-11-01",
-   "vuLe": "2026-11-17"
+   "vuLe": "2026-11-23"
   },
   {
    "id": "jb-dde9fe08611c880d",
@@ -3253,7 +4645,7 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17"
+   "vuLe": "2026-11-23"
   },
   {
    "id": "li-4487821490",
@@ -7218,7 +8610,7 @@
     }
    ],
    "premiereVue": "2026-11-09",
-   "vuLe": "2026-11-09",
+   "vuLe": "2026-11-23",
    "dateApprox": "Plus de 7 jours"
   },
   {
@@ -9308,7 +10700,7 @@
     }
    ],
    "premiereVue": "2026-11-05",
-   "vuLe": "2026-11-13",
+   "vuLe": "2026-11-23",
    "dateApprox": "Plus de 7 jours"
   },
   {
@@ -11247,7 +12639,7 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-23",
    "secteur": "Pâtes, papiers et forêt"
   },
   {
@@ -11445,7 +12837,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-23",
    "secteur": "Manufacturier"
   },
   {
@@ -12588,9 +13980,15 @@
     }
    ],
    "premiereVue": "2026-11-01",
-   "vuLe": "2026-11-01",
+   "vuLe": "2026-11-23",
    "dateApprox": "Plus de 7 jours",
-   "secteur": "Manufacturier"
+   "secteur": "Manufacturier",
+   "autresLieux": [
+    "Joliette, QC"
+   ],
+   "autresRegions": [
+    "Lanaudière"
+   ]
   },
   {
    "id": "jb-40c8e839b42e7817",
@@ -12689,26 +14087,6 @@
    "premiereVue": "2026-11-01",
    "vuLe": "2026-11-01",
    "dateApprox": "Plus de 7 jours"
-  },
-  {
-   "id": "jb-5fa41994d1b748f8",
-   "titre": "Chargé(e) de projets procédés papetiers",
-   "entreprise": "Cascades",
-   "lieu": "Kingsey Falls, QC",
-   "region": "Centre-du-Québec",
-   "domaine": "Gestion de projets",
-   "publieLe": "2026-10-29T10:12:00-04:00",
-   "urlOffre": "https://ca.indeed.com/viewjob?jk=5fa41994d1b748f8",
-   "sources": [
-    {
-     "nom": "Indeed",
-     "url": "https://ca.indeed.com/viewjob?jk=5fa41994d1b748f8"
-    }
-   ],
-   "premiereVue": "2026-11-01",
-   "vuLe": "2026-11-01",
-   "dateApprox": "Plus de 7 jours",
-   "secteur": "Pâtes, papiers et forêt"
   },
   {
    "id": "jb-536573d7333d4bbd",
@@ -12967,8 +14345,15 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04",
-   "secteur": "Construction et génie-conseil"
+   "vuLe": "2026-11-23",
+   "secteur": "Construction et génie-conseil",
+   "autresLieux": [
+    "Sherbrooke, QC"
+   ],
+   "autresRegions": [
+    "Estrie"
+   ],
+   "modalite": "Hybride"
   },
   {
    "id": "li-4484111420",
@@ -13955,7 +15340,7 @@
     }
    ],
    "premiereVue": "2026-10-27",
-   "vuLe": "2026-10-28",
+   "vuLe": "2026-11-23",
    "secteur": "Manufacturier"
   },
   {
@@ -14000,7 +15385,7 @@
     }
    ],
    "premiereVue": "2026-10-27",
-   "vuLe": "2026-10-29",
+   "vuLe": "2026-11-23",
    "secteur": "Manufacturier"
   },
   {
@@ -14559,26 +15944,6 @@
    "vuLe": "2026-10-29",
    "dateApprox": "Plus de 7 jours",
    "secteur": "Public et parapublic"
-  },
-  {
-   "id": "jb-1648939fdcefdabb",
-   "titre": "Spécialiste électrique, chargé de projet",
-   "entreprise": "Ball Corporation",
-   "lieu": "Sherbrooke, QC",
-   "region": "Estrie",
-   "domaine": "Gestion de projets",
-   "publieLe": "2026-10-26T16:39:00-04:00",
-   "urlOffre": "https://ca.indeed.com/viewjob?jk=1648939fdcefdabb",
-   "sources": [
-    {
-     "nom": "Indeed",
-     "url": "https://ca.indeed.com/viewjob?jk=1648939fdcefdabb"
-    }
-   ],
-   "premiereVue": "2026-10-29",
-   "vuLe": "2026-10-29",
-   "dateApprox": "Plus de 7 jours",
-   "secteur": "Manufacturier"
   },
   {
    "id": "jb-967e6ace6b40ad23",
@@ -16898,8 +18263,9 @@
     }
    ],
    "premiereVue": "2026-10-24",
-   "vuLe": "2026-10-28",
-   "secteur": "Manufacturier"
+   "vuLe": "2026-11-23",
+   "secteur": "Manufacturier",
+   "modalite": "Hybride"
   },
   {
    "id": "li-4481002288",
@@ -17245,7 +18611,7 @@
     }
    ],
    "premiereVue": "2026-10-23",
-   "vuLe": "2026-11-17",
+   "vuLe": "2026-11-23",
    "secteur": "Agroalimentaire"
   },
   {
@@ -17300,6 +18666,28 @@
    ]
   },
   {
+   "id": "li-4481615001",
+   "titre": "Contrôleur(se) financier(ère)",
+   "entreprise": "Groupe Sovima",
+   "lieu": "Saint-Bruno-de-Montarville, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-10-23T07:40:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4481615001/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4481615001/"
+    },
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=02f021fd39a4180f"
+    }
+   ],
+   "premiereVue": "2026-10-23",
+   "vuLe": "2026-11-23"
+  },
+  {
    "id": "li-4480688306",
    "titre": "Mechanical Engineer - Magog, Canada",
    "entreprise": "Arjo",
@@ -17335,24 +18723,6 @@
    ],
    "premiereVue": "2026-10-23",
    "vuLe": "2026-10-28"
-  },
-  {
-   "id": "li-4481615001",
-   "titre": "Contrôleur(se) financier(ère)",
-   "entreprise": "Groupe Sovima",
-   "lieu": "Saint-Bruno-de-Montarville, QC",
-   "region": "Montérégie",
-   "domaine": "Finance et comptabilité",
-   "publieLe": "2026-10-23T07:40:00-04:00",
-   "urlOffre": "https://www.linkedin.com/jobs/view/4481615001/",
-   "sources": [
-    {
-     "nom": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4481615001/"
-    }
-   ],
-   "premiereVue": "2026-10-23",
-   "vuLe": "2026-11-05"
   },
   {
    "id": "li-4481376420",
@@ -18903,7 +20273,7 @@
     }
    ],
    "premiereVue": "2026-10-24",
-   "vuLe": "2026-10-28",
+   "vuLe": "2026-11-23",
    "secteur": "Agroalimentaire"
   },
   {
@@ -19820,7 +21190,7 @@
     }
    ],
    "premiereVue": "2026-10-21",
-   "vuLe": "2026-11-09",
+   "vuLe": "2026-11-23",
    "secteur": "Agroalimentaire"
   },
   {
@@ -21893,28 +23263,6 @@
    "dateApprox": "Plus de 7 jours"
   },
   {
-   "id": "jb-2c937f3d73eb1e6c",
-   "titre": "Ingénieur électrique – Développement de produits",
-   "entreprise": "Merkur",
-   "lieu": "Sherbrooke, QC",
-   "region": "Estrie",
-   "domaine": "Ingénierie et production",
-   "publieLe": "2026-10-14T08:32:00-04:00",
-   "urlOffre": "https://ca.indeed.com/viewjob?jk=2c937f3d73eb1e6c",
-   "sources": [
-    {
-     "nom": "Indeed",
-     "url": "https://ca.indeed.com/viewjob?jk=2c937f3d73eb1e6c"
-    }
-   ],
-   "premiereVue": "2026-10-28",
-   "vuLe": "2026-10-28",
-   "dateApprox": "Plus de 7 jours",
-   "autresLieux": [
-    "Valcourt, QC"
-   ]
-  },
-  {
    "id": "jb-d83490e723226f80",
    "titre": "Concepteur mécanique pièces de plastique pour véhicules",
    "entreprise": "Trisotech services-conseils",
@@ -23584,7 +24932,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-10-28",
+   "vuLe": "2026-11-23",
    "secteur": "Manufacturier"
   },
   {
@@ -23607,8 +24955,9 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-10-28",
-   "secteur": "Manufacturier"
+   "vuLe": "2026-11-23",
+   "secteur": "Manufacturier",
+   "modalite": "Hybride"
   },
   {
    "id": "li-4477997935",
@@ -23653,7 +25002,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-11-17",
+   "vuLe": "2026-11-23",
    "secteur": "Manufacturier"
   },
   {
@@ -24031,7 +25380,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-23",
    "secteur": "Agroalimentaire"
   },
   {
@@ -24321,7 +25670,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-11-04"
+   "vuLe": "2026-11-23"
   },
   {
    "id": "li-4466937659",
@@ -24532,7 +25881,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-10-28"
+   "vuLe": "2026-11-23"
   },
   {
    "id": "li-4477851468",
@@ -24720,7 +26069,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-23",
    "secteur": "Pâtes, papiers et forêt"
   },
   {
@@ -25615,28 +26964,6 @@
    "secteur": "Construction et génie-conseil"
   },
   {
-   "id": "jb-be4f54fc5e1749a8",
-   "titre": "Ingénieur systèmes embarqués",
-   "entreprise": "Merkur",
-   "lieu": "Sherbrooke, QC",
-   "region": "Estrie",
-   "domaine": "Ingénierie et production",
-   "publieLe": "2026-10-14T07:40:00-04:00",
-   "urlOffre": "https://ca.indeed.com/viewjob?jk=be4f54fc5e1749a8",
-   "sources": [
-    {
-     "nom": "Indeed",
-     "url": "https://ca.indeed.com/viewjob?jk=be4f54fc5e1749a8"
-    }
-   ],
-   "dateApprox": "Plus de 7 jours",
-   "premiereVue": "2026-10-14",
-   "vuLe": "2026-10-28",
-   "autresLieux": [
-    "Valcourt, QC"
-   ]
-  },
-  {
    "id": "jb-f421fa591fd8aae7",
    "titre": "Chef(fe) de service Innovation",
    "entreprise": "ROYER",
@@ -26512,7 +27839,8 @@
    ],
    "dateApprox": "Plus de 7 jours",
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-10-28"
+   "vuLe": "2026-10-28",
+   "secteur": "Transport et logistique"
   },
   {
    "id": "jb-6555967aa65eb4dd",
@@ -28698,7 +30026,7 @@
     }
    ],
    "premiereVue": "2026-10-07",
-   "vuLe": "2026-10-28",
+   "vuLe": "2026-11-23",
    "secteur": "Manufacturier"
   },
   {
