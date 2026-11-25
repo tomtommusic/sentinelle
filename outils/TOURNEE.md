@@ -18,7 +18,7 @@ Ce document décrit la tournée automatique du matin (lundi au vendredi). Elle s
   - gérant et chargé de projet.
 - **Période :** offres des 60 derniers jours. Celles de 7 à 60 jours sont les plus utiles.
 - **Secteurs suivis de près (depuis le 9 novembre 2026) :** énergie (Hydro-Québec, éolien, lignes de transport), défense et construction navale (Davie et ses fournisseurs), mines et métallurgie, agroalimentaire, environnement, santé et pharma, et direction générale d'organisations (municipalités, MRC, coopératives, OBNL). Chaque offre et chaque prospect reçoit un secteur (`outils/secteurs.py`, appelé par `tournee.py` et `decouvrir.py`), qui alimente le filtre « Secteur d'activité ».
-- **Territoire :** Estrie, Centre-du-Québec, Mauricie, Lanaudière, Montérégie, Chaudière-Appalaches, Laurentides, Québec (Capitale-Nationale), Montréal et Laval. **Depuis le 9 novembre 2026, aussi :** Abitibi-Témiscamingue, Nord-du-Québec, Côte-Nord, Saguenay–Lac-Saint-Jean et Bas-Saint-Laurent. La liste des villes par région est dans `outils/commun.py` (`REG`, `REGIONS_SUD`, `REGIONS_RESSOURCES`).
+- **Territoire :** Estrie, Centre-du-Québec, Mauricie, Lanaudière, Montérégie, Chaudière-Appalaches, Laurentides, Québec (Capitale-Nationale), Montréal et Laval. **Depuis le 9 novembre 2026, aussi :** Abitibi-Témiscamingue, Nord-du-Québec, Côte-Nord, Saguenay–Lac-Saint-Jean et Bas-Saint-Laurent. **Depuis le 25 novembre 2026, aussi l'Outaouais** (Gatineau et environs). La liste des villes par région est dans `outils/commun.py` (`REG`, `REGIONS_SUD`, `REGIONS_RESSOURCES`).
 - **Exclusions :**
   - les agences de recrutement, qui sont des concurrentes : la liste est dans `commun.py` (`AGENCES`), à compléter au besoin;
   - les offres « Confidentiel ».
@@ -39,6 +39,8 @@ Deux requêtes, pour chaque ville pivot avec son rayon :
   - `QS3` agroalimentaire, environnement, pharma : `"transformation alimentaire" OR "assurance qualité alimentaire" OR "traitement des eaux" OR "affaires réglementaires"`
 
 **Régions ressources (lundi et jeudi) :** QG, plus QS2 en Abitibi et sur la Côte-Nord et QS1 au Bas-Saint-Laurent et au Saguenay, une page chacune, pour Rouyn-Noranda (50), Val-d'Or (40), Chibougamau (80), Sept-Îles (40), Baie-Comeau (40), Saguenay (40), Alma (40), Rimouski (50) et Rivière-du-Loup (50). Avec `fromage=7` le lundi et `fromage=3` le jeudi. Garder les pauses de 10 à 15 secondes entre les pages.
+
+**Outaouais (chaque jour) :** QG (2 pages), QA, QO et QT pour Gatineau (30). QE ne donne presque rien. Indeed mêle beaucoup d'offres d'Ottawa (Ontario) : `tournee.py` les ignore (hors territoire). LinkedIn donne de meilleurs résultats pour Gatineau.
 
 **QS1 et QS3 dans le sud :** une page par jour, en alternance entre Sherbrooke, Trois-Rivières, Québec, Lévis, Montréal et Saint-Jean-sur-Richelieu.
 
@@ -75,7 +77,7 @@ Le compte LinkedIn utilisé est personnel. Il ne faut **jamais dépasser 12 page
 |---|---|
 | Lundi | Sherbrooke, Granby, Drummondville, Victoriaville |
 | Mardi | Trois-Rivières, Shawinigan, Joliette, Saint-Hyacinthe |
-| Mercredi | Saint-Jean-sur-Richelieu, Longueuil, Laval |
+| Mercredi | Gatineau (4 pages), Saint-Jean-sur-Richelieu, Longueuil, Laval |
 | Jeudi | Québec, Lévis |
 | Vendredi | Montréal (6 pages) et régions ressources (6 pages) : Rouyn-Noranda et Sept-Îles les semaines paires, Saguenay et Rimouski les semaines impaires |
 

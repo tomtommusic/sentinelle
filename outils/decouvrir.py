@@ -25,8 +25,8 @@ GRANDS = {"barilla", "dynamite", "fadoq", "kraft", "metso", "glencore", "mines",
 MULTI = {"ghd", "continental", "albany", "beaulieu", "camso", "michelin", "siemens", "rolls", "airbus", "amazon", "artelia", "edf", "kiewit", "dra", "bnp", "future", "sysco", "maple", "pratt", "wsp", "ametek", "fives", "volvo", "kerry", "prevost", "realtruck", "kinaxis", "sofina", "newly", "cyient", "sogeclair", "halo", "migso", "malvern", "flying", "air", "andritz", "celanese", "systra", "nordex", "mckesson", "multi", "transdev", "ge", "samsic", "deloitte", "pwc", "pepsico", "stantec", "steris", "atkinsrealis", "sika", "amrize", "trane", "harris", "wipro", "carrier", "vinci", "alcoa", "arcelormittal", "bridgestone", "cpkc", "general", "home", "honeywell", "kpmg", "sysco", "tetra", "hatch", "hcltech", "cyient", "teledyne",
          "lactalis", "gordon", "eurovia", "expleo", "bunge", "essity", "rheinmetall", "valmet", "owens", "colliers", "graymont", "nova", "mda", "arjo", "chart",
          "bel", "broan", "bridor", "nortek", "litostroj", "artelia", "intersand", "vins"}
-EXCLUS = {"mines"}  # retirés à la main (Agnico Eagle)
-AGENCES = {"mesar", "larouche", "artemis", "cristalrh", "robert", "recrutement", "odgers", "aleanza", "confidential"}
+EXCLUS = {"mines", "barreau", "college", "regroupement", "senat"}  # retirés à la main (Agnico Eagle)
+AGENCES = {"ancia", "carter", "exceleris", "insight", "lro", "myticas", "platinum", "reveille", "sogenix", "talinko", "tango", "technogenie", "mesar", "larouche", "artemis", "cristalrh", "robert", "recrutement", "odgers", "aleanza", "confidential"}
 
 aujourd = datetime.date.today().isoformat()
 ajout = []
@@ -58,7 +58,7 @@ ids = {e["id"] for e in pros["entreprises"]}
 ajout = [a for a in ajout if a["id"] not in ids]
 pros["entreprises"].extend(ajout)
 pros["miseAJour"] = aujourd
-pros["territoire"] = "Estrie (Cantons-de-l'Est), Centre-du-Québec, Mauricie, Lanaudière, Montérégie, Chaudière-Appalaches, Laurentides, Québec, Montréal, Laval, et depuis novembre 2026 : Abitibi-Témiscamingue, Nord-du-Québec, Côte-Nord, Saguenay–Lac-Saint-Jean et Bas-Saint-Laurent"
+pros["territoire"] = "Estrie (Cantons-de-l'Est), Centre-du-Québec, Mauricie, Lanaudière, Montérégie, Chaudière-Appalaches, Laurentides, Québec, Montréal, Laval, et depuis novembre 2026 : Abitibi-Témiscamingue, Nord-du-Québec, Côte-Nord, Saguenay–Lac-Saint-Jean, Bas-Saint-Laurent et Outaouais"
 json.dump(pros, open(R + 'prospects.json', 'w'), ensure_ascii=False, indent=1)
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from secteurs import tout as secteurs_tout

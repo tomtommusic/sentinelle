@@ -1,7 +1,7 @@
 {
  "tournee": {
-  "date": "2026-11-23T10:23:00-04:00",
-  "regions": "Abitibi-Témiscamingue, Bas-Saint-Laurent, Capitale-Nationale, Centre-du-Québec, Chaudière-Appalaches, Côte-Nord, Estrie, Lanaudière, Laurentides, Laval, Mauricie, Montréal, Montérégie, Saguenay–Lac-Saint-Jean · offres des 60 derniers jours",
+  "date": "2026-11-25T11:13:00-04:00",
+  "regions": "Abitibi-Témiscamingue, Bas-Saint-Laurent, Capitale-Nationale, Centre-du-Québec, Chaudière-Appalaches, Côte-Nord, Estrie, Lanaudière, Laurentides, Laval, Mauricie, Montréal, Montérégie, Outaouais, Saguenay–Lac-Saint-Jean · offres des 60 derniers jours",
   "sources": [
    "Indeed",
    "Jobillico",
@@ -74,6 +74,623 @@
  },
  "offres": [
   {
+   "id": "jb-a8f567a8e525b6af",
+   "titre": "Ingénieur usine",
+   "entreprise": "Howmet Aerospace",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-25T10:58:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=a8f567a8e525b6af",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=a8f567a8e525b6af"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4485016804/"
+    }
+   ],
+   "premiereVue": "2026-11-04",
+   "vuLe": "2026-11-25",
+   "secteur": "Aérospatiale"
+  },
+  {
+   "id": "li-4494923378",
+   "titre": "Director of Operations",
+   "entreprise": "Fuel It Refuelling",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Opérations et production",
+   "publieLe": "2026-11-25T10:38:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494923378/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494923378/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4494649214",
+   "titre": "Directeur de la maintenance/Directrice de la maintenance",
+   "entreprise": "Arcand et Associés",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Qualité, maintenance et SST",
+   "publieLe": "2026-11-25T10:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494649214/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494649214/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4494639178",
+   "titre": "D'ingénieur(e) de projets (Project Engineer)",
+   "entreprise": "Celanese",
+   "lieu": "Boucherville, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-25T09:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494639178/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494639178/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4439088697",
+   "titre": "Analyste financier",
+   "entreprise": "GRAITEC GROUP",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-25T08:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4439088697/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4439088697/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "jb-63305f23d9d4a888",
+   "titre": "Ingénieur systèmes",
+   "entreprise": "Segula Technologies",
+   "lieu": "Saint-Bruno-de-Montarville, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-25T07:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=63305f23d9d4a888",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=63305f23d9d4a888"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4487006241/"
+    }
+   ],
+   "premiereVue": "2026-11-04",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4494751891",
+   "titre": "Directeur.trice, Planification des effectifs",
+   "entreprise": "Intact",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Direction",
+   "publieLe": "2026-11-25T03:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494751891/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494751891/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Services financiers et professionnels"
+  },
+  {
+   "id": "li-4494492177",
+   "titre": "SUPERVISEUR(E) DE PROJET / Project Supervisor",
+   "entreprise": "First Onsite Restauration Après Sinistre",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-25T01:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494492177/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494492177/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4494447525",
+   "titre": "Technical Program Manager",
+   "entreprise": "Comtech Telecommunications Corp.",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-24T21:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494447525/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494447525/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4494461132",
+   "titre": "Financial Controller",
+   "entreprise": "Aspire Software",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-24T21:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494461132/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494461132/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Technologies"
+  },
+  {
+   "id": "li-4494736133",
+   "titre": "Ingénieur conception électrique",
+   "entreprise": "EPIQ Machinery",
+   "lieu": "Saint-Bruno-de-Montarville, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-24T17:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494736133/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494736133/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4494420214",
+   "titre": "Directeur(trice) des finances et de l’administration",
+   "entreprise": "Institut de planification financière",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-24T17:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494420214/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494420214/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Services financiers et professionnels"
+  },
+  {
+   "id": "li-4493039652",
+   "titre": "Chef(e) de service, attraction des investissements",
+   "entreprise": "Ville de Gatineau",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-24T16:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493039652/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493039652/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Public et parapublic"
+  },
+  {
+   "id": "li-4494723581",
+   "titre": "Directrice ou directeur adjoint.e à la direction des ressour",
+   "entreprise": "Cégep Saint-Jean-sur-Richelieu",
+   "lieu": "Saint-Jean-Sur-Richelieu, QC",
+   "region": "Montérégie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-24T16:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494723581/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494723581/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Public et parapublic"
+  },
+  {
+   "id": "li-4493050249",
+   "titre": "Directeur général/Directrice générale",
+   "entreprise": "Industries d'Acier Inoxydable",
+   "lieu": "Boucherville, QC",
+   "region": "Montérégie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-24T16:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493050249/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493050249/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "li-4494375686",
+   "titre": "Ingénieur projets",
+   "entreprise": "Aliments Morehouse Canada",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-24T15:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494375686/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494375686/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "jb-4649df17082b679e",
+   "titre": "Contrôleur financier",
+   "entreprise": "Agropur",
+   "lieu": "Saint-Hubert, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-24T13:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=4649df17082b679e",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=4649df17082b679e"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493015993/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "li-4493027711",
+   "titre": "Senior Accountant, Consolidations",
+   "entreprise": "Énergie Brookfield",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-24T13:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493027711/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493027711/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Énergie"
+  },
+  {
+   "id": "li-4494141934",
+   "titre": "Ingénieur(e) maintenance électrique",
+   "entreprise": "Université McGill - Gestion des installations et services auxiliaires",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Qualité, maintenance et SST",
+   "publieLe": "2026-11-24T12:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494141934/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494141934/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Public et parapublic"
+  },
+  {
+   "id": "li-4493022534",
+   "titre": "Chef de la direction financière - Hybride",
+   "entreprise": "ISAAC Instruments",
+   "lieu": "Saint-Bruno-de-Montarville, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-24T12:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493022534/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493022534/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4494380586",
+   "titre": "Contrôleur financier",
+   "entreprise": "Barreau du Québec",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-24T12:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494380586/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494380586/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4494088608",
+   "titre": "Mechanical Building Engineer",
+   "entreprise": "BPA",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494088608/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494088608/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4450726892",
+   "titre": "Ingénieure intermédiaire ou Ingénieur intermédiaire – Géotec",
+   "entreprise": "EXP",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4450726892/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4450726892/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4494079844",
+   "titre": "Ingénieur·e associé·e – Intégration de systèmes",
+   "entreprise": "Innergex",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494079844/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494079844/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Énergie"
+  },
+  {
+   "id": "li-4491656137",
+   "titre": "Ingénieur.e en structure",
+   "entreprise": "LAPORTE",
+   "lieu": "Brossard, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491656137/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491656137/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4492661068",
+   "titre": "Ingénieur emballage - Excellence opérationnelle et Développe",
+   "entreprise": "Agropur",
+   "lieu": "Saint-Hubert, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492661068/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492661068/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "li-4494014646",
+   "titre": "Directrice ou Directeur Maison de la Famille Lemoyne",
+   "entreprise": "Maison de la Famille Lemoyne",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4494014646/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4494014646/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492657017",
+   "titre": "Directeur.trice – Rapports financiers et optimisation",
+   "entreprise": "Air Transat",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492657017/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492657017/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4492635366",
+   "titre": "Analyste financier·ère",
+   "entreprise": "Jean Coutu",
+   "lieu": "Varennes, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492635366/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492635366/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4493681146",
+   "titre": "Directeur.trice principal.e des ressources humaines",
+   "entreprise": "Uniboard",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493681146/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493681146/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4493676551",
+   "titre": "Conseiller(ère) en Ressources Humaines",
+   "entreprise": "Groupe PACO",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493676551/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493676551/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492639723",
+   "titre": "Analyste RH",
+   "entreprise": "ArcelorMittal Produits longs Canada",
+   "lieu": "Contrecoeur, QC",
+   "region": "Montérégie",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-24T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492639723/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492639723/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Mines et métallurgie"
+  },
+  {
    "id": "li-4469253154",
    "titre": "Chef.fe Automatisation intelligente (RPA et IA)",
    "entreprise": "Lassonde",
@@ -92,6 +709,935 @@
    "vuLe": "2026-11-23",
    "modalite": "Hybride",
    "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "li-4460109651",
+   "titre": "Test Cell Engineer",
+   "entreprise": "FTAI Aviation",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4460109651/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4460109651/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Aérospatiale"
+  },
+  {
+   "id": "li-4492341788",
+   "titre": "Directeur d'équipe Entreprise",
+   "entreprise": "Banque Nationale du Canada",
+   "lieu": "Saint-Jean-Sur-Richelieu, QC",
+   "region": "Montérégie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492341788/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492341788/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Services financiers et professionnels"
+  },
+  {
+   "id": "jb-d95592b360f2efb1",
+   "titre": "TI / IT - Architecte principal des applications et développe",
+   "entreprise": "JAM Industries Ltd",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Technologies de l'information",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=d95592b360f2efb1",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=d95592b360f2efb1"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Télétravail",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-d93b6938a29ed329",
+   "titre": "Superviseur(e) de maintenance",
+   "entreprise": "Les Pliages Apaulo",
+   "lieu": "Waterville, QC",
+   "region": "Estrie",
+   "domaine": "Qualité, maintenance et SST",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=d93b6938a29ed329",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=d93b6938a29ed329"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-7fb97bbeecf917cd",
+   "titre": "Gestionnaire de territoire",
+   "entreprise": "Enviro Connexions",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=7fb97bbeecf917cd",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=7fb97bbeecf917cd"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-ac27111f15588dba",
+   "titre": "CPI en mécanique du bâtiment",
+   "entreprise": "DWB Consultants",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=ac27111f15588dba",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=ac27111f15588dba"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-9f79c80ee964e965",
+   "titre": "Ingénieur (e) informatique – Infrastructures TI | Microsoft",
+   "entreprise": "Wixi",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Technologies de l'information",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=9f79c80ee964e965",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=9f79c80ee964e965"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-573953023248fd53",
+   "titre": "Ingénieur(e) en génie civil",
+   "entreprise": "Construction St-Arnaud",
+   "lieu": "Sainte-Geneviève-de-Batiscan, QC",
+   "region": "Mauricie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=573953023248fd53",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=573953023248fd53"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-08554f0c4dd12995",
+   "titre": "Contrôleur(e) financier(ère) et administration",
+   "entreprise": "Réseau aquatique Drummondville",
+   "lieu": "Drummondville, QC",
+   "region": "Centre-du-Québec",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=08554f0c4dd12995",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=08554f0c4dd12995"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-8b4d9ee56977d52e",
+   "titre": "Directeur(trice) adjoint(e), Ingénierie",
+   "entreprise": "Échafauds Plus Québec",
+   "lieu": "Saint-Augustin-de-Desmaures, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=8b4d9ee56977d52e",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=8b4d9ee56977d52e"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-883292dd35fb5e6c",
+   "titre": "Conseiller(ère) principal(e), Sécurité – Architecture de séc",
+   "entreprise": "Intact Financial",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=883292dd35fb5e6c",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=883292dd35fb5e6c"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Télétravail",
+   "dateApprox": "Moins de 7 jours",
+   "autresLieux": [
+    "Montréal, QC",
+    "Saint-Hyacinthe, QC"
+   ],
+   "autresRegions": [
+    "Montréal",
+    "Montérégie"
+   ],
+   "secteur": "Services financiers et professionnels"
+  },
+  {
+   "id": "jb-5222d0c7e8d70804",
+   "titre": "Spécialiste aux soumissions - Chauffage (contrat de 12 mois)",
+   "entreprise": "Wolseley Canada",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=5222d0c7e8d70804",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=5222d0c7e8d70804"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-101df97daf73666e",
+   "titre": "Contrôleur(euse) financier(ère)",
+   "entreprise": "Resonetics, LLC",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=101df97daf73666e",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=101df97daf73666e"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-5b35388d5b6b5fb7",
+   "titre": "Ingénieur·e investigateur·trice, origine, cause, propagation",
+   "entreprise": "J.S. Held LLC",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=5b35388d5b6b5fb7",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=5b35388d5b6b5fb7"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "autresLieux": [
+    "Montréal, QC"
+   ],
+   "autresRegions": [
+    "Montréal"
+   ],
+   "secteur": "Transport et logistique"
+  },
+  {
+   "id": "jb-495e66cafc59bfee",
+   "titre": "Contrôleur financier",
+   "entreprise": "Solugen Global",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=495e66cafc59bfee",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=495e66cafc59bfee"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-e6330c24a0ec7aab",
+   "titre": "Contrôleur des finances",
+   "entreprise": "Éducation internationale",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=e6330c24a0ec7aab",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=e6330c24a0ec7aab"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Télétravail",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-fa7018ead6e13804",
+   "titre": "Gestionnaire aux programmes",
+   "entreprise": "Regroupement des centres d'amitié autoch",
+   "lieu": "Wendake, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=fa7018ead6e13804",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=fa7018ead6e13804"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-ecf2cbb7d8ccc7f5",
+   "titre": "Analyste financier(ère)",
+   "entreprise": "Regroupement des centres d'amitié autoch",
+   "lieu": "Wendake, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=ecf2cbb7d8ccc7f5",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=ecf2cbb7d8ccc7f5"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-063fdc12371b7d47",
+   "titre": "Contrôleur adjoint",
+   "entreprise": "LG Art Factory",
+   "lieu": "Saint-Augustin-de-Desmaures, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=063fdc12371b7d47",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=063fdc12371b7d47"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-a3eb801b74994bee",
+   "titre": "Ingénieure ou ingénieur chargé de projets en chaussées",
+   "entreprise": "Ministère des Transports et de la Mobili",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=a3eb801b74994bee",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=a3eb801b74994bee"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Public et parapublic"
+  },
+  {
+   "id": "jb-17f4b777715e0057",
+   "titre": "Ingénieur ou ingénieure en mécanique et tuyauterie",
+   "entreprise": "Norda Stelo",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=17f4b777715e0057",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=17f4b777715e0057"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-94aded1befaa7f16",
+   "titre": "5c-Lévis-Concepteur / CP Automatisation",
+   "entreprise": "Everest Automation",
+   "lieu": "Lévis, QC",
+   "region": "Chaudière-Appalaches",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=94aded1befaa7f16",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=94aded1befaa7f16"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-f0bcda9ce6f891de",
+   "titre": "Superviseur(e) de sites",
+   "entreprise": "WSP",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=f0bcda9ce6f891de",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=f0bcda9ce6f891de"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-8d86b50a38ddd9bf",
+   "titre": "Chef(fe) d'équipe, Services techniques en mécanique & tuyaut",
+   "entreprise": "AtkinsRéalis",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Génie mécanique",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=8d86b50a38ddd9bf",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=8d86b50a38ddd9bf"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-5a97d8e9edf92493",
+   "titre": "Conseiller(ère) en comptabilité / Conseiller(ère) principal(",
+   "entreprise": "iA Groupe financier / iA Financial Group",
+   "lieu": "Québec, QC",
+   "region": "Capitale-Nationale",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=5a97d8e9edf92493",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=5a97d8e9edf92493"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Services financiers et professionnels"
+  },
+  {
+   "id": "jb-6eaee7885601652c",
+   "titre": "Agent(e) de méthodes / Methods Agent",
+   "entreprise": "Groupe DCM",
+   "lieu": "Anjou, QC",
+   "region": "Montréal",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=6eaee7885601652c",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=6eaee7885601652c"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-cf244c85a754442b",
+   "titre": "Coordonnateur(trice) bilingue de la paie / Bilingual Payroll",
+   "entreprise": "WITRON Service Canada Corporation",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=cf244c85a754442b",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=cf244c85a754442b"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-17fd72fa6ede96ef",
+   "titre": "Ingénieur(e) de projet",
+   "entreprise": "Air Liquide",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=17fd72fa6ede96ef",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=17fd72fa6ede96ef"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-1f0aad820e9ab147",
+   "titre": "Métallurgiste senior ou ingénieur(e) de procédé senior (+10",
+   "entreprise": "Soutex",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=1f0aad820e9ab147",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=1f0aad820e9ab147"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Mines et métallurgie"
+  },
+  {
+   "id": "jb-a830b4c556bb2319",
+   "titre": "Assistant.e Contrôleur Financier",
+   "entreprise": "Warwick Le Crystal Montréal",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=a830b4c556bb2319",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=a830b4c556bb2319"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-221d67a8402a6260",
+   "titre": "Chargé(e) de projets - Métallerie",
+   "entreprise": "Atomic Soudure",
+   "lieu": "Outremont, QC",
+   "region": "Montréal",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=221d67a8402a6260",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=221d67a8402a6260"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-a8929494408c4486",
+   "titre": "Concepteur(trice) / Dessinateur(trice) électrique Industriel",
+   "entreprise": "Create your design",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=a8929494408c4486",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=a8929494408c4486"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Télétravail",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-c5ca8c23a16ba308",
+   "titre": "Spécialiste de la paie",
+   "entreprise": "Collège Jean-Eudes",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=c5ca8c23a16ba308",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=c5ca8c23a16ba308"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-bac88bc06b8f48c2",
+   "titre": "Gestionnaire technique senior – Lubrification industrielle -",
+   "entreprise": "Sinto",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=bac88bc06b8f48c2",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=bac88bc06b8f48c2"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Télétravail",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-3907f8eb4f6c37f9",
+   "titre": "Contrôleur documentaire & financier de projets",
+   "entreprise": "landForma architecturePaysage",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=3907f8eb4f6c37f9",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=3907f8eb4f6c37f9"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-cc1cab534ff2d490",
+   "titre": "Ingénieur de projets",
+   "entreprise": "Morehouse",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=cc1cab534ff2d490",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=cc1cab534ff2d490"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-3da12f4f02041853",
+   "titre": "Coordinateur(trice) approvisionnement et production",
+   "entreprise": "kotmo",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Approvisionnement et logistique",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=3da12f4f02041853",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=3da12f4f02041853"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-4f328d97ce1f05b4",
+   "titre": "Directeur(trice) achats",
+   "entreprise": "Remorques CFT",
+   "lieu": "Terrebonne, QC",
+   "region": "Lanaudière",
+   "domaine": "Approvisionnement et logistique",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=4f328d97ce1f05b4",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=4f328d97ce1f05b4"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-323a6b74abd80293",
+   "titre": "Contrôleur(euse) comptable",
+   "entreprise": "Groupe Rivest l'Assomption",
+   "lieu": "L'Assomption, QC",
+   "region": "Lanaudière",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=323a6b74abd80293",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=323a6b74abd80293"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-bf3775ebc8696c02",
+   "titre": "Contrôleur(euse) financier(ère)",
+   "entreprise": "ACCS",
+   "lieu": "Terrebonne, QC",
+   "region": "Lanaudière",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=bf3775ebc8696c02",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=bf3775ebc8696c02"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-6cd17752429a2e4c",
+   "titre": "Ingénieur(e) - Infrastructures urbaines",
+   "entreprise": "GBi Experts-conseils",
+   "lieu": "Repentigny, QC",
+   "region": "Lanaudière",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=6cd17752429a2e4c",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=6cd17752429a2e4c"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "jb-bd49d7308d0a20c0",
+   "titre": "Contrôleur(euse) comptable",
+   "entreprise": "Centre des congres Saint-Hyacinthe",
+   "lieu": "Saint-Hyacinthe, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=bd49d7308d0a20c0",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=bd49d7308d0a20c0"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Public et parapublic"
+  },
+  {
+   "id": "jb-380a0c7ad29c9d4b",
+   "titre": "Répartiteur(euse) - Superviseur du Transport",
+   "entreprise": "Metalium",
+   "lieu": "Beloeil, QC",
+   "region": "Montérégie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=380a0c7ad29c9d4b",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=380a0c7ad29c9d4b"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-8e8566d55080b451",
+   "titre": "Coordonnateur(trice) de produits",
+   "entreprise": "DE LA FONTAINE",
+   "lieu": "Sherbrooke, QC",
+   "region": "Estrie",
+   "domaine": "Direction",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=8e8566d55080b451",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=8e8566d55080b451"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-b50e5ca168c468d5",
+   "titre": "Analyste financier junior",
+   "entreprise": "NexWav",
+   "lieu": "Saint-Jean-sur-Richelieu, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=b50e5ca168c468d5",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=b50e5ca168c468d5"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-ccea103966a7388a",
+   "titre": "Superviseur(e) logistique",
+   "entreprise": "Ameriplas",
+   "lieu": "Saint-Jean-sur-Richelieu, QC",
+   "region": "Montérégie",
+   "domaine": "Approvisionnement et logistique",
+   "publieLe": "2026-11-22T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=ccea103966a7388a",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=ccea103966a7388a"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "secteur": "Transport et logistique"
   },
   {
    "id": "jb-5fa41994d1b748f8",
@@ -174,6 +1720,249 @@
    "vuLe": "2026-11-23",
    "modalite": "Hybride",
    "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4455766685",
+   "titre": "Spécialiste principal en ingénierie des essais/Senior Test E",
+   "entreprise": "Telesat",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4455766685/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4455766685/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4491960668",
+   "titre": "Directeur(trice) – Service des ressources financières (00863",
+   "entreprise": "Cégep de l'Outaouais",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491960668/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491960668/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Public et parapublic"
+  },
+  {
+   "id": "li-4476902174",
+   "titre": "Gestionnaire principal(e), tourisme et développement des mar",
+   "entreprise": "Groupe Nordik",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4476902174/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4476902174/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4485539480",
+   "titre": "Bilingual Area Finance and Administration Manager",
+   "entreprise": "Securitas Canada",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4485539480/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4485539480/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4488563501",
+   "titre": "(Remote) Project Manager, Professional Services",
+   "entreprise": "Harris Computer",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4488563501/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4488563501/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Télétravail"
+  },
+  {
+   "id": "li-4491958442",
+   "titre": "Ingénieur(e) de projets / Project Engineer",
+   "entreprise": "Veolia | Water Tech",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491958442/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491958442/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Environnement"
+  },
+  {
+   "id": "li-4492939674",
+   "titre": "Ingénieur électrique",
+   "entreprise": "Les Services de gestion Quantum",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492939674/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492939674/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492955919",
+   "titre": "Directeur de l'Équipe de Redressement (Montréal, Québec ou a",
+   "entreprise": "Investissement Québec",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Direction",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492955919/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492955919/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4493200358",
+   "titre": "Gestionnaire, ingénierie et opérations des installations / M",
+   "entreprise": "Galderma",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Opérations et production",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4493200358/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4493200358/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492850004",
+   "titre": "Directeur(trice) technique",
+   "entreprise": "Odyscène",
+   "lieu": "Sainte-Thérése, QC",
+   "region": "Laurentides",
+   "domaine": "Direction",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492850004/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492850004/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492834549",
+   "titre": "Partenaire d’affaires en ressources humaines",
+   "entreprise": "Odyscène",
+   "lieu": "Sainte-Thérése, QC",
+   "region": "Laurentides",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492834549/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492834549/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492838540",
+   "titre": "Gestionnaire, ressources humaines",
+   "entreprise": "Maple Leaf Foods",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492838540/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492838540/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Agroalimentaire"
+  },
+  {
+   "id": "li-4449201821",
+   "titre": "Partenaire en acquisition de talents",
+   "entreprise": "MIGSO-PCUBED",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-21T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4449201821/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4449201821/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
   },
   {
    "id": "jb-1648939fdcefdabb",
@@ -274,6 +2063,242 @@
    "premiereVue": "2026-11-23",
    "vuLe": "2026-11-23",
    "secteur": "Manufacturier"
+  },
+  {
+   "id": "jb-10233982dffd85cb",
+   "titre": "Directeur principal des opérations - QC",
+   "entreprise": "Solina Group",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Opérations et production",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=10233982dffd85cb",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=10233982dffd85cb"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4484730991/"
+    }
+   ],
+   "premiereVue": "2026-11-01",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4475442477",
+   "titre": "Ingénieur(e)-spécialiste en acoustique",
+   "entreprise": "WSP au Canada",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4475442477/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4475442477/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4492532464",
+   "titre": "Data Quality Engineer",
+   "entreprise": "PLATO",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Qualité, maintenance et SST",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492532464/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492532464/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492503458",
+   "titre": "Executive Director",
+   "entreprise": "Services Financiers Rioux",
+   "lieu": "L'Ange-Gardien, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492503458/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492503458/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492764411",
+   "titre": "Director of Engineering",
+   "entreprise": "Anvil Capture Systems",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492764411/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492764411/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4492718377",
+   "titre": "Ingénieur de Fiabilité / Reliability Engineer",
+   "entreprise": "Galderma",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Qualité, maintenance et SST",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492718377/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492718377/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492506669",
+   "titre": "Contrôleur financier - Contrôleuse financière | Controller",
+   "entreprise": "Groupe Adag",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492506669/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492506669/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4492936621",
+   "titre": "Ingénieure ou ingénieur structure - poste situé à Longueuil",
+   "entreprise": "CIMA+",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492936621/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492936621/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "autresLieux": [
+    "Laval, QC"
+   ],
+   "autresRegions": [
+    "Laval"
+   ],
+   "secteur": "Construction et génie-conseil"
+  },
+  {
+   "id": "li-4492528344",
+   "titre": "Directeur·trice - information financière",
+   "entreprise": "Innergex",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492528344/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492528344/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Énergie"
+  },
+  {
+   "id": "li-4492189919",
+   "titre": "Coordonnateur ressources humaines – Opérations",
+   "entreprise": "Groupe Grandio",
+   "lieu": "Brossard, QC",
+   "region": "Montérégie",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492189919/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492189919/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4489065308",
+   "titre": "Conseiller en ressources humaines/Conseillère en ressources",
+   "entreprise": "Fenplast",
+   "lieu": "Delson, QC",
+   "region": "Montérégie",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4489065308/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4489065308/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4465096055",
+   "titre": "Directeur (trice) principal, opérations et performance",
+   "entreprise": "KOLOSTAT",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Opérations et production",
+   "publieLe": "2026-11-20T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4465096055/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4465096055/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
   },
   {
    "id": "li-4467766668",
@@ -406,7 +2431,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "dateApprox": "Moins de 7 jours",
    "secteur": "Pâtes, papiers et forêt"
   },
@@ -445,7 +2470,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "modalite": "Hybride",
    "dateApprox": "Moins de 7 jours",
    "secteur": "Construction et génie-conseil"
@@ -485,7 +2510,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "dateApprox": "Moins de 7 jours"
   },
   {
@@ -504,7 +2529,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "dateApprox": "Moins de 7 jours",
    "secteur": "Agroalimentaire"
   },
@@ -603,8 +2628,11 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
-   "dateApprox": "Moins de 7 jours"
+   "vuLe": "2026-11-25",
+   "dateApprox": "Moins de 7 jours",
+   "autresLieux": [
+    "Saint-lambert-de-lauzon, QC"
+   ]
   },
   {
    "id": "jb-e37c898d13103bef",
@@ -622,7 +2650,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "dateApprox": "Moins de 7 jours"
   },
   {
@@ -641,7 +2669,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "dateApprox": "Moins de 7 jours"
   },
   {
@@ -700,7 +2728,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "dateApprox": "Moins de 7 jours"
   },
   {
@@ -719,7 +2747,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "dateApprox": "Moins de 7 jours",
    "secteur": "Manufacturier"
   },
@@ -798,7 +2826,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "dateApprox": "Moins de 7 jours",
    "secteur": "Manufacturier"
   },
@@ -858,7 +2886,7 @@
     }
    ],
    "premiereVue": "2026-11-23",
-   "vuLe": "2026-11-23",
+   "vuLe": "2026-11-25",
    "modalite": "Hybride",
    "dateApprox": "Moins de 7 jours"
   },
@@ -1180,6 +3208,256 @@
    "premiereVue": "2026-11-23",
    "vuLe": "2026-11-23",
    "dateApprox": "Moins de 7 jours"
+  },
+  {
+   "id": "jb-617b60f6cfc944b9",
+   "titre": "Ingénieur(e) de projets",
+   "entreprise": "LION",
+   "lieu": "Saint-Jérôme, QC",
+   "region": "Laurentides",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://ca.indeed.com/viewjob?jk=617b60f6cfc944b9",
+   "sources": [
+    {
+     "nom": "Indeed",
+     "url": "https://ca.indeed.com/viewjob?jk=617b60f6cfc944b9"
+    },
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492243066/"
+    }
+   ],
+   "premiereVue": "2026-10-14",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4459042775",
+   "titre": "Ingénieur(e) principal(e) en essais / Senior Test Engineer",
+   "entreprise": "Telesat",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4459042775/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4459042775/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4491853563",
+   "titre": "Regional Manager",
+   "entreprise": "Gestion Zagora",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Direction",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491853563/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491853563/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492168152",
+   "titre": "Manager, Asset Management and Logistics",
+   "entreprise": "Sénat du Canada",
+   "lieu": "Gatineau, QC",
+   "region": "Outaouais",
+   "domaine": "Approvisionnement et logistique",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492168152/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492168152/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Transport et logistique"
+  },
+  {
+   "id": "li-4492234632",
+   "titre": "Validation Engineer",
+   "entreprise": "Conseil national de recherches Canada",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492234632/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492234632/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Environnement"
+  },
+  {
+   "id": "li-4492060564",
+   "titre": "Project Engineer",
+   "entreprise": "Airgas",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492060564/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492060564/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4492047849",
+   "titre": "Project Engineer",
+   "entreprise": "Air Liquide",
+   "lieu": "Montréal, QC",
+   "region": "Montréal",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492047849/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492047849/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4491332150",
+   "titre": "Director",
+   "entreprise": "Desjardins",
+   "lieu": "Montréal-Ouest, QC",
+   "region": "Montréal",
+   "domaine": "Direction",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491332150/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491332150/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Services financiers et professionnels"
+  },
+  {
+   "id": "li-4492036791",
+   "titre": "Analyste financier/Analyste financière",
+   "entreprise": "Intersand",
+   "lieu": "Boucherville, QC",
+   "region": "Montérégie",
+   "domaine": "Finance et comptabilité",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492036791/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492036791/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
+  },
+  {
+   "id": "li-4492076020",
+   "titre": "Directeur(trice) de projets – Traitement des eaux",
+   "entreprise": "Aquatech société de gestion de l'eau",
+   "lieu": "Longueuil, QC",
+   "region": "Montérégie",
+   "domaine": "Gestion de projets",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492076020/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492076020/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Environnement"
+  },
+  {
+   "id": "li-4491711249",
+   "titre": "Chef de Service RH - Développement organisationnel et Gestio",
+   "entreprise": "Groupe Meloche",
+   "lieu": "Beauharnois, QC",
+   "region": "Montérégie",
+   "domaine": "Ressources humaines",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4491711249/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4491711249/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25"
+  },
+  {
+   "id": "li-4490895997",
+   "titre": "CI Engineer",
+   "entreprise": "Howmet Aerospace",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4490895997/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4490895997/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "secteur": "Aérospatiale"
+  },
+  {
+   "id": "li-4492409853",
+   "titre": "Ingénieur / Ingénieure - Immotique",
+   "entreprise": "BPA",
+   "lieu": "Laval, QC",
+   "region": "Laval",
+   "domaine": "Ingénierie et production",
+   "publieLe": "2026-11-19T11:13:00-04:00",
+   "urlOffre": "https://www.linkedin.com/jobs/view/4492409853/",
+   "sources": [
+    {
+     "nom": "LinkedIn",
+     "url": "https://www.linkedin.com/jobs/view/4492409853/"
+    }
+   ],
+   "premiereVue": "2026-11-25",
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride",
+   "secteur": "Construction et génie-conseil"
   },
   {
    "id": "li-4474412962",
@@ -1646,7 +3924,8 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17"
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
   },
   {
    "id": "li-4490182507",
@@ -1664,7 +3943,7 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-17"
+   "vuLe": "2026-11-25"
   },
   {
    "id": "jb-4020db2eed2b07f9",
@@ -1803,7 +4082,7 @@
     }
    ],
    "premiereVue": "2026-11-17",
-   "vuLe": "2026-11-23"
+   "vuLe": "2026-11-25"
   },
   {
    "id": "li-4490104221",
@@ -10451,7 +12730,10 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04"
+   "vuLe": "2026-11-25",
+   "autresLieux": [
+    "Rive-Sud de Montréal, QC"
+   ]
   },
   {
    "id": "li-4484606077",
@@ -11294,7 +13576,7 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-25",
    "secteur": "Transport et logistique"
   },
   {
@@ -11409,7 +13691,7 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-25",
    "dateApprox": "Plus de 7 jours"
   },
   {
@@ -11509,25 +13791,6 @@
    "vuLe": "2026-11-04",
    "dateApprox": "Plus de 7 jours",
    "secteur": "Énergie"
-  },
-  {
-   "id": "jb-63305f23d9d4a888",
-   "titre": "Ingénieur systèmes",
-   "entreprise": "Segula Technologies",
-   "lieu": "Saint-Bruno-de-Montarville, QC",
-   "region": "Montérégie",
-   "domaine": "Ingénierie et production",
-   "publieLe": "2026-11-01T07:51:00-04:00",
-   "urlOffre": "https://ca.indeed.com/viewjob?jk=63305f23d9d4a888",
-   "sources": [
-    {
-     "nom": "Indeed",
-     "url": "https://ca.indeed.com/viewjob?jk=63305f23d9d4a888"
-    }
-   ],
-   "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04",
-   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-5cf796a3d68241ba",
@@ -12200,26 +14463,6 @@
    "dateApprox": "Plus de 7 jours"
   },
   {
-   "id": "jb-a8f567a8e525b6af",
-   "titre": "Ingénieur usine",
-   "entreprise": "Howmet Aerospace",
-   "lieu": "Laval, QC",
-   "region": "Laval",
-   "domaine": "Ingénierie et production",
-   "publieLe": "2026-11-01T07:51:00-04:00",
-   "urlOffre": "https://ca.indeed.com/viewjob?jk=a8f567a8e525b6af",
-   "sources": [
-    {
-     "nom": "Indeed",
-     "url": "https://ca.indeed.com/viewjob?jk=a8f567a8e525b6af"
-    }
-   ],
-   "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04",
-   "dateApprox": "Plus de 7 jours",
-   "secteur": "Aérospatiale"
-  },
-  {
    "id": "jb-01ebbbae377a24e3",
    "titre": "Contrôleur de coûts principal",
    "entreprise": "EBC",
@@ -12273,7 +14516,7 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-25",
    "secteur": "Aérospatiale"
   },
   {
@@ -12546,7 +14789,7 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-25",
    "secteur": "Aérospatiale"
   },
   {
@@ -12912,7 +15155,7 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-13",
+   "vuLe": "2026-11-25",
    "secteur": "Agroalimentaire",
    "autresLieux": [
     "Montérégie, QC"
@@ -12921,24 +15164,6 @@
     "Montérégie"
    ],
    "modalite": "Hybride"
-  },
-  {
-   "id": "li-4484977534",
-   "titre": "Contrôleur financier / Contrôleuse financière",
-   "entreprise": "Exceleris",
-   "lieu": "Brossard, QC",
-   "region": "Montérégie",
-   "domaine": "Finance et comptabilité",
-   "publieLe": "2026-10-30T07:08:00-04:00",
-   "urlOffre": "https://www.linkedin.com/jobs/view/4484977534/",
-   "sources": [
-    {
-     "nom": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4484977534/"
-    }
-   ],
-   "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04"
   },
   {
    "id": "li-4485269079",
@@ -13436,25 +15661,6 @@
    "vuLe": "2026-11-01",
    "dateApprox": "Plus de 7 jours",
    "secteur": "Construction et génie-conseil"
-  },
-  {
-   "id": "jb-10233982dffd85cb",
-   "titre": "Directeur principal des opérations - QC",
-   "entreprise": "Solina Group",
-   "lieu": "Laval, QC",
-   "region": "Laval",
-   "domaine": "Opérations et production",
-   "publieLe": "2026-10-29T10:12:00-04:00",
-   "urlOffre": "https://ca.indeed.com/viewjob?jk=10233982dffd85cb",
-   "sources": [
-    {
-     "nom": "Indeed",
-     "url": "https://ca.indeed.com/viewjob?jk=10233982dffd85cb"
-    }
-   ],
-   "premiereVue": "2026-11-01",
-   "vuLe": "2026-11-01",
-   "dateApprox": "Plus de 7 jours"
   },
   {
    "id": "jb-09c658371f877b4e",
@@ -14218,7 +16424,8 @@
     }
    ],
    "premiereVue": "2026-11-04",
-   "vuLe": "2026-11-04"
+   "vuLe": "2026-11-25",
+   "modalite": "Hybride"
   },
   {
    "id": "li-4484478712",
@@ -14489,24 +16696,6 @@
    "vuLe": "2026-10-29"
   },
   {
-   "id": "li-4462521816",
-   "titre": "Gestionnaire comptabilité",
-   "entreprise": "Ancia",
-   "lieu": "Lévis, QC",
-   "region": "Chaudière-Appalaches",
-   "domaine": "Finance et comptabilité",
-   "publieLe": "2026-10-28T16:39:00-04:00",
-   "urlOffre": "https://www.linkedin.com/jobs/view/4462521816/",
-   "sources": [
-    {
-     "nom": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4462521816/"
-    }
-   ],
-   "premiereVue": "2026-10-29",
-   "vuLe": "2026-10-29"
-  },
-  {
    "id": "li-4482540515",
    "titre": "Analyste en planification et performance financière",
    "entreprise": "Promutuel Assurance",
@@ -14616,7 +16805,13 @@
     }
    ],
    "premiereVue": "2026-10-28",
-   "vuLe": "2026-11-13"
+   "vuLe": "2026-11-25",
+   "autresLieux": [
+    "Laval, QC"
+   ],
+   "autresRegions": [
+    "Laval"
+   ]
   },
   {
    "id": "li-4484245319",
@@ -15100,13 +17295,15 @@
     }
    ],
    "premiereVue": "2026-10-29",
-   "vuLe": "2026-11-13",
+   "vuLe": "2026-11-25",
    "modalite": "Hybride",
    "autresLieux": [
-    "Montréal, QC"
+    "Montréal, QC",
+    "Brossard, QC"
    ],
    "autresRegions": [
-    "Montréal"
+    "Montréal",
+    "Montérégie"
    ]
   },
   {
@@ -15301,24 +17498,6 @@
    "autresRegions": [
     "Montréal"
    ]
-  },
-  {
-   "id": "li-4471690691",
-   "titre": "Contrôleur corporatif principal",
-   "entreprise": "Larouche Raymond",
-   "lieu": "Trois-Rivières, QC",
-   "region": "Mauricie",
-   "domaine": "Finance et comptabilité",
-   "publieLe": "2026-10-27T08:40:00-04:00",
-   "urlOffre": "https://www.linkedin.com/jobs/view/4471690691/",
-   "sources": [
-    {
-     "nom": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4471690691/"
-    }
-   ],
-   "premiereVue": "2026-10-27",
-   "vuLe": "2026-10-28"
   },
   {
    "id": "li-4483718001",
@@ -17324,7 +19503,7 @@
     }
    ],
    "premiereVue": "2026-10-25",
-   "vuLe": "2026-10-28",
+   "vuLe": "2026-11-25",
    "secteur": "Agroalimentaire"
   },
   {
@@ -18685,7 +20864,7 @@
     }
    ],
    "premiereVue": "2026-10-23",
-   "vuLe": "2026-11-23"
+   "vuLe": "2026-11-25"
   },
   {
    "id": "li-4480688306",
@@ -19646,42 +21825,6 @@
    "premiereVue": "2026-10-22",
    "vuLe": "2026-10-28",
    "secteur": "Construction et génie-conseil"
-  },
-  {
-   "id": "li-4482025868",
-   "titre": "Ingénieur(e) mécanique - Granby",
-   "entreprise": "Sogenix groupe conseil",
-   "lieu": "Granby, QC",
-   "region": "Montérégie",
-   "domaine": "Génie mécanique",
-   "publieLe": "2026-10-22T07:40:00-04:00",
-   "urlOffre": "https://www.linkedin.com/jobs/view/4482025868/",
-   "sources": [
-    {
-     "nom": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4482025868/"
-    }
-   ],
-   "premiereVue": "2026-10-22",
-   "vuLe": "2026-10-28"
-  },
-  {
-   "id": "li-4482041470",
-   "titre": "CPI en génie mécanique - Granby",
-   "entreprise": "Sogenix groupe conseil",
-   "lieu": "Granby, QC",
-   "region": "Montérégie",
-   "domaine": "Génie mécanique",
-   "publieLe": "2026-10-22T07:40:00-04:00",
-   "urlOffre": "https://www.linkedin.com/jobs/view/4482041470/",
-   "sources": [
-    {
-     "nom": "LinkedIn",
-     "url": "https://www.linkedin.com/jobs/view/4482041470/"
-    }
-   ],
-   "premiereVue": "2026-10-22",
-   "vuLe": "2026-10-28"
   },
   {
    "id": "li-4363500026",
@@ -20701,8 +22844,15 @@
     }
    ],
    "premiereVue": "2026-10-21",
-   "vuLe": "2026-10-28",
-   "secteur": "Construction et génie-conseil"
+   "vuLe": "2026-11-25",
+   "secteur": "Construction et génie-conseil",
+   "autresLieux": [
+    "Gatineau, QC"
+   ],
+   "autresRegions": [
+    "Outaouais"
+   ],
+   "modalite": "Hybride"
   },
   {
    "id": "li-4416927629",
@@ -21808,7 +23958,7 @@
     }
    ],
    "premiereVue": "2026-10-21",
-   "vuLe": "2026-11-04",
+   "vuLe": "2026-11-25",
    "secteur": "Santé et pharma"
   },
   {
@@ -25475,7 +27625,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-11-05",
+   "vuLe": "2026-11-25",
    "autresLieux": [
     "Montréal, QC"
    ],
@@ -26544,7 +28694,7 @@
     }
    ],
    "premiereVue": "2026-10-14",
-   "vuLe": "2026-10-28",
+   "vuLe": "2026-11-25",
    "secteur": "Public et parapublic"
   },
   {
@@ -28317,25 +30467,6 @@
     {
      "nom": "Indeed",
      "url": "https://ca.indeed.com/viewjob?jk=1b621f85d6867039"
-    }
-   ],
-   "dateApprox": "Plus de 7 jours",
-   "premiereVue": "2026-10-14",
-   "vuLe": "2026-10-28"
-  },
-  {
-   "id": "jb-617b60f6cfc944b9",
-   "titre": "Ingénieur(e) de projets",
-   "entreprise": "LION",
-   "lieu": "Saint-Jérôme, QC",
-   "region": "Laurentides",
-   "domaine": "Ingénierie et production",
-   "publieLe": "2026-10-14T07:40:00-04:00",
-   "urlOffre": "https://ca.indeed.com/viewjob?jk=617b60f6cfc944b9",
-   "sources": [
-    {
-     "nom": "Indeed",
-     "url": "https://ca.indeed.com/viewjob?jk=617b60f6cfc944b9"
     }
    ],
    "dateApprox": "Plus de 7 jours",
@@ -30438,8 +32569,15 @@
     }
    ],
    "premiereVue": "2026-10-07",
-   "vuLe": "2026-10-28",
-   "secteur": "Énergie"
+   "vuLe": "2026-11-25",
+   "secteur": "Énergie",
+   "autresLieux": [
+    "Montréal, QC"
+   ],
+   "autresRegions": [
+    "Montréal"
+   ],
+   "modalite": "Hybride"
   },
   {
    "id": "li-4467276702",
