@@ -153,6 +153,9 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) { re
 const gx = (q) => "https://www.google.com/search?q=" + encodeURIComponent(q);
 const lx = (q) => "https://www.linkedin.com/search/results/people/?keywords=" + encodeURIComponent(q);
 
+// Candidate lists start closed; the ones opened stay open while the page is open (status changes redraw the page).
+const OUVERTS = new Set();
+document.addEventListener("toggle", (e) => { const d = e.target; if (d.classList && d.classList.contains("js-cand")) { if (d.open) OUVERTS.add(d.dataset.id); else OUVERTS.delete(d.dataset.id); } }, true);
 function dessiner() {
   if (!M.length) {
     $("liste").innerHTML = `<div class="carte vide-g"><b>Aucun mandat pour l'instant.</b><span>Importe le fichier de mandats préparé par Claude (bouton orange ci-dessus).</span></div>`;
@@ -165,7 +168,7 @@ function dessiner() {
       <div><h2>${esc(m.titre)}</h2><div class="sous">${esc([m.client, m.lieu, m.salaire].filter(Boolean).join(" · "))}</div></div>
       <div class="chips"><span>${c.length} candidat${c.length > 1 ? "s" : ""}</span>${STATUTS.filter(nb).map(s => `<span>${esc(s)} : ${nb(s)}</span>`).join("")}</div>
       ${m.criteres && m.criteres.length ? `<details class="bloc"><summary>Ce qu'on cherche</summary><ul class="crit">${m.criteres.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>` : ""}
-      <details class="bloc" open><summary>Candidats</summary>
+      <details class="bloc js-cand" data-id="${esc(m.id || m.titre)}"${OUVERTS.has(m.id || m.titre) ? " open" : ""}><summary>Candidats</summary>
         ${c.length ? `<div class="tbl"><table><thead><tr><th>Score</th><th>Nom</th><th>Poste et entreprise</th><th>Pourquoi</th><th>Statut</th><th>Note</th><th></th></tr></thead><tbody>
         ${c.map((x, j) => [x, j]).sort((a, b) => (b[0].score ?? -1) - (a[0].score ?? -1)).map(([x, j]) => `<tr>
           <td>${x.score != null ? `<span class="sc ${x.score >= 75 ? "hi" : x.score >= 62 ? "mid" : ""}">${+x.score}</span>` : ""}${x.nouveau ? `<span class="nv">nouveau</span>` : ""}</td>
