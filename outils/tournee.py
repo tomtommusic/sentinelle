@@ -76,9 +76,9 @@ PARTOUT = "Partout au Québec"
 def modalite(ville, titre):
     """Repère le télétravail : préfixe Indeed, suffixe LinkedIn ou titre. Rend (ville nettoyée, modalité)."""
     mode = None
-    m = re.match(r"(t[ée]l[ée]travail(?: hybride)?|hybride|en partie en t[ée]l[ée]travail|remote|hybrid)(?: (?:à|a|in) |$)", ville, re.I)
+    m = re.match(r"(t[ée]l[ée]travail(?: hybride)?|hybride|en partie en t[ée]l[ée]travail|remote|hybrid work|hybrid)(?: (?:à|a|in) |$)", ville, re.I)
     if m:
-        mode = "Télétravail" if re.fullmatch(r"t[ée]l[ée]travail|remote", m.group(1), re.I) else "Hybride"
+        mode = "Télétravail" if re.fullmatch(r"t[ée]l[ée]travail|remote", m.group(1), re.I) else "Hybride"  # Indeed en anglais : « Hybrid work in X », « Remote in X »
         ville = ville[m.end():].strip()
     m = re.search(r"\s*\((hybride|hybrid|à distance|a distance|remote|sur site|on-site)\)$", ville, re.I)
     if m:

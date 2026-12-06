@@ -1,7 +1,74 @@
 {
- "miseAJour": "2026-10-28",
+ "miseAJour": "2026-12-06",
  "explication": "Nouvelles publiques (agrandissements, nouvelles usines, acquisitions, campagnes d'embauche) qui annoncent des besoins de recrutement avant l'affichage des postes.",
  "signaux": [
+  {
+   "id": "omnifab-2026-11",
+   "date": "2026-11-30",
+   "entreprise": "Omnifab",
+   "ville": "Louiseville",
+   "region": "Mauricie",
+   "type": "Agrandissement",
+   "titre": "Omnifab reçoit 8,3 M$ pour agrandir son usine de Louiseville",
+   "resume": "Le fabricant d'équipements industriels Omnifab obtient un financement de 8,3 M$ pour agrandir ses installations de Louiseville. Le nombre d'emplois n'est pas précisé.",
+   "montant": "8,3 M$",
+   "emplois": "Non précisé",
+   "echeance": "À confirmer",
+   "force": "Fort",
+   "angle": "PME manufacturière en croissance : l'agrandissement demandera souvent un directeur de production, un ingénieur de fabrication ou un contrôleur. Féliciter la direction pour l'annonce et demander comment elle compte structurer l'équipe pour la nouvelle capacité.",
+   "sources": [
+    {
+     "nom": "Noovo Info",
+     "url": "https://www.noovo.info/videos/2026/11/30/omnifab-recoit-83-m-pour-agrandir-ses-installations/"
+    }
+   ]
+  },
+  {
+   "id": "troilus-2026-12",
+   "date": "2026-12-03",
+   "entreprise": "Troilus Gold (projet or-cuivre Troilus)",
+   "ville": "Chibougamau",
+   "region": "Nord-du-Québec",
+   "type": "Projet minier",
+   "titre": "Troilus signe avec Hitachi et Wajax pour son parc d'équipements et vise la construction en 2027",
+   "resume": "Lettre d'attribution d'environ 455 M$ pour le parc d'équipements miniers. La construction est visée en 2027, avec plus de 1 000 emplois en construction puis environ 820 par année en exploitation, sur 26 ans. Formation prévue à Chibougamau et Mistissini.",
+   "montant": "Environ 455 M$ (équipements), 1,9 G$ sur la vie de la mine",
+   "emplois": "Plus de 1 000 en construction, environ 820 en exploitation",
+   "echeance": "Construction visée en 2027",
+   "force": "Moyen",
+   "angle": "Une minière qui passe du projet à la construction bâtit son équipe de gestion : surintendants, ingénieurs miniers et de maintenance, contrôleur de projet, RH. Approcher maintenant, avant la décision de construction, pour les postes clés de l'équipe propriétaire.",
+   "sources": [
+    {
+     "nom": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3414597/0/fr/troilus-hitachi-et-wajax-annoncent-un-partenariat-pour-la-fourniture-d-%C3%A9quipements-miniers-afin-de-faire-progresser-le-projet-or-cuivre-troilus-au-qu%C3%A9bec-vers-la-construction.html"
+    }
+   ]
+  },
+  {
+   "id": "paccar-2026-12",
+   "date": "2026-12-04",
+   "entreprise": "PACCAR du Canada",
+   "ville": "Sainte-Thérèse",
+   "region": "Laurentides",
+   "type": "Investissement",
+   "titre": "Québec et Ottawa appuient la transformation de l'usine PACCAR de Sainte-Thérèse",
+   "resume": "Projet de 34,6 M$ : l'usine ajoutera l'assemblage de camions lourds de classe 8, aujourd'hui faits aux États-Unis et au Mexique. Environ 600 emplois sauvegardés et une centaine créés au terme du projet.",
+   "montant": "34,6 M$ (dont 5,5 M$ de Québec)",
+   "emplois": "600 sauvegardés, environ 100 créés",
+   "echeance": "Non précisée",
+   "force": "Faible",
+   "angle": "Grande entreprise avec son propre recrutement, mais le nouveau produit va stimuler les sous-traitants de la région (usinage, composantes, logistique) : surveiller les fournisseurs de PACCAR dans les Laurentides et à Laval.",
+   "sources": [
+    {
+     "nom": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/quebec-soutient-paccar-du-canada-pour-assurer-la-perennite-de-lusine-de-sainte-therese-73363"
+    },
+    {
+     "nom": "Gouvernement du Canada",
+     "url": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-annonce-un-investissement-avec-paccar-visant-a-renforcer-les-capacites-de-fabrication-de-camions-lourds-au-quebec.html"
+    }
+   ]
+  },
   {
    "id": "mecxel-2026-10",
    "date": "2026-10-26",

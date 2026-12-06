@@ -1,5 +1,5 @@
 {
- "miseAJour": "2026-11-30",
+ "miseAJour": "2026-12-06",
  "territoire": "Estrie (Cantons-de-l'Est), Centre-du-Québec, Mauricie, Lanaudière, Montérégie, Chaudière-Appalaches, Laurentides, Québec, Montréal, Laval, et depuis novembre 2026 : Abitibi-Témiscamingue, Nord-du-Québec, Côte-Nord, Saguenay–Lac-Saint-Jean, Bas-Saint-Laurent et Outaouais",
  "entreprises": [
   {
@@ -7497,7 +7497,7 @@
    "nom": "Proximit",
    "region": "Estrie",
    "ville": "Sherbrooke",
-   "secteur": "Construction et génie-conseil",
+   "secteur": "À préciser",
    "decouvert": "2026-10-27",
    "taille": "",
    "type": "Privé",
@@ -7507,8 +7507,7 @@
     "Taille à confirmer (probablement une PME)",
     "Recrute des profils spécialisés (Gestion de projets)",
     "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-10-27"
-   ],
-   "secteurAuto": true
+   ]
   },
   {
    "id": "gcm-consultants",
@@ -13168,7 +13167,7 @@
    "nom": "Colas Québec",
    "region": "Chaudière-Appalaches",
    "ville": "Lévis",
-   "secteur": "À préciser",
+   "secteur": "Construction et génie-conseil",
    "decouvert": "2026-11-01",
    "taille": "1000+",
    "type": "Privé",
@@ -13178,7 +13177,8 @@
     "Très grande organisation : équipe d'acquisition de talents interne",
     "Recrute des profils spécialisés (Gestion de projets)",
     "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-11-01"
-   ]
+   ],
+   "secteurAuto": true
   },
   {
    "id": "tc-transcontinental",
@@ -21658,6 +21658,1150 @@
     "Recrute des profils spécialisés (Direction)",
     "Recrute en ce moment : 2 offres en cours dans Sentinelle (Direction), découverte le 2026-11-30"
    ]
+  },
+  {
+   "id": "le-groupe-cirque-du-soleil",
+   "nom": "Le Groupe Cirque du Soleil",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction, Opérations et production)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Direction, Opérations et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "cab",
+   "nom": "CAB",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "tekna-ose-tekna",
+   "nom": "Tekna (OSE:TEKNA)",
+   "region": "Estrie",
+   "ville": "Sherbrooke",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "la-rue-des-femmes",
+   "nom": "La rue des Femmes",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "xerxes",
+   "nom": "Xerxes",
+   "region": "Centre-du-Québec",
+   "ville": "Drummondville",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "brookfield-renewable-n-a",
+   "nom": "Brookfield Renewable N.A.",
+   "region": "Outaouais",
+   "ville": "Gatineau",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "ciao-technologies",
+   "nom": "Ciao Technologies",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "biotwin-international",
+   "nom": "BioTwin International",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "rugged-monitoring",
+   "nom": "Rugged Monitoring",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "omterra",
+   "nom": "Omterra",
+   "region": "Mauricie",
+   "ville": "Trois-Rivières et périphérie",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "agrifoods-international-cooperative-ltd",
+   "nom": "Agrifoods International Cooperative Ltd",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "Agroalimentaire",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "sentrex-health-solutions",
+   "nom": "Sentrex Health Solutions",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "Santé et pharma",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "acensi",
+   "nom": "ACENSI",
+   "region": "Montréal",
+   "ville": "Montréal et périphérie",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "nyx-hemera-technologies",
+   "nom": "Nyx Hemera Technologies",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ventes et développement des affaires)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ventes et développement des affaires), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "just-for-laughs-juste-pour-rire",
+   "nom": "Just For Laughs / Juste pour rire",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "ambioner",
+   "nom": "Ambioner",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "cq-search-group-ltd",
+   "nom": "CQ Search Group Ltd.",
+   "region": "Capitale-Nationale",
+   "ville": "Québec et périphérie",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "papiers-white-birch",
+   "nom": "Papiers White Birch",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "Pâtes, papiers et forêt",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "ul-solutions",
+   "nom": "UL Solutions",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "foretcompetences",
+   "nom": "ForêtCompétences",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "Pâtes, papiers et forêt",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "frontmatec",
+   "nom": "Frontmatec",
+   "region": "Chaudière-Appalaches",
+   "ville": "St-Anselme",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "sge-societe-generale-d-electrotechnique",
+   "nom": "SGE - Société Générale d'Électrotechnique",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "lauzon-giroux-comptables-professionnels-agrees",
+   "nom": "Lauzon Giroux, Comptables Professionnels Agréés",
+   "region": "Laurentides",
+   "ville": "Blainville",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "bentallgreenoak",
+   "nom": "BentallGreenOak",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction, Opérations et production)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Direction, Opérations et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "comite-sectoriel-de-main-d-oeuvre-de-l-industrie-des-mines-csmo-mines",
+   "nom": "Comité sectoriel de main-d'oeuvre de l'industrie des mines (CSMO Mines)",
+   "region": "Abitibi-Témiscamingue",
+   "ville": "Abitibi-Témiscamingue",
+   "secteur": "Mines et métallurgie",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction, Ingénierie et production)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Direction, Ingénierie et production), découverte le 2026-12-06"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "skadra",
+   "nom": "Skadra",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "copart",
+   "nom": "Copart",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "lgs-une-societe-ibm",
+   "nom": "LGS, une société IBM",
+   "region": "Chaudière-Appalaches",
+   "ville": "Lévis",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "gestab-service-d-accompagnement-comptable",
+   "nom": "GESTAB - Service d'accompagnement comptable",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "logisco",
+   "nom": "LOGISCO",
+   "region": "Chaudière-Appalaches",
+   "ville": "Lévis",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "cimic-group",
+   "nom": "CIMIC Group",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "mantel",
+   "nom": "Mantel",
+   "region": "Mauricie",
+   "ville": "Trois-Rivières",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "cooperative-de-l-universite-de-sherbrook",
+   "nom": "Coopérative de l'Université de Sherbrook",
+   "region": "Estrie",
+   "ville": "Sherbrooke",
+   "secteur": "Public et parapublic",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Public / parapublic",
+   "score": -5,
+   "categorie": "Peu probable",
+   "raisons": [
+    "Employeur public : embauche encadrée par des conventions et des règles d'attribution de contrats",
+    "1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "previa-solutions",
+   "nom": "Previa Solutions",
+   "region": "Estrie",
+   "ville": "Sherbrooke",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "usihome",
+   "nom": "UsiHOME",
+   "region": "Estrie",
+   "ville": "Magog",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "eaglevizion",
+   "nom": "EAGLEVIZION",
+   "region": "Estrie",
+   "ville": "Sherbrooke",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "puits-bernier",
+   "nom": "Puits Bernier",
+   "region": "Estrie",
+   "ville": "Sherbrooke",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "amq-premiere",
+   "nom": "AMQ Premiere",
+   "region": "Capitale-Nationale",
+   "ville": "Quebec City",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "ph-tech",
+   "nom": "PH Tech",
+   "region": "Chaudière-Appalaches",
+   "ville": "Lévis",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité, Qualité, maintenance et SST)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Finance et comptabilité, Qualité, maintenance et SST), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "simplex-location-d-outils",
+   "nom": "Simplex location d'outils",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "groupe-belisle-construction",
+   "nom": "Groupe Bélisle Construction",
+   "region": "Lanaudière",
+   "ville": "Joliette",
+   "secteur": "Construction et génie-conseil",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "gelpac-poly",
+   "nom": "Gelpac Poly",
+   "region": "Montérégie",
+   "ville": "Farnham",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Opérations et production, Qualité, maintenance et SST)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Opérations et production, Qualité, maintenance et SST), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "armstrong-hunt",
+   "nom": "Armstrong-Hunt",
+   "region": "Montérégie",
+   "ville": "Granby",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "saint-gobain",
+   "nom": "Saint Gobain",
+   "region": "Montérégie",
+   "ville": "Cowansville",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "kia-quebec",
+   "nom": "KIA Québec",
+   "region": "Capitale-Nationale",
+   "ville": "Quebec City",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "m1-composites-technology",
+   "nom": "M1 Composites Technology",
+   "region": "Laval",
+   "ville": "Laval",
+   "secteur": "Manufacturier",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ],
+   "secteurAuto": true
+  },
+  {
+   "id": "aplin",
+   "nom": "Aplin",
+   "region": "Outaouais",
+   "ville": "Gatineau",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "marjolaine-dion-c-o-et-rh",
+   "nom": "Marjolaine Dion C.O. et RH",
+   "region": "Centre-du-Québec",
+   "ville": "Tingwick",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "wonderbrands",
+   "nom": "Wonderbrands",
+   "region": "Montérégie",
+   "ville": "Longueuil",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Opérations et production, Qualité, maintenance et SST)",
+    "Recrute en ce moment : 2 offres en cours dans Sentinelle (Opérations et production, Qualité, maintenance et SST), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "nature-s-touch",
+   "nom": "Nature's Touch",
+   "region": "Montréal",
+   "ville": "Saint-Laurent",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "oldcastle-apg",
+   "nom": "Oldcastle APG",
+   "region": "Montérégie",
+   "ville": "Candiac",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Opérations et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Opérations et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "proampac",
+   "nom": "ProAmpac",
+   "region": "Estrie",
+   "ville": "Richmond",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Opérations et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Opérations et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "developpement-rekern",
+   "nom": "Développement Rekern",
+   "region": "Mauricie",
+   "ville": "Trois-Rivières",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Opérations et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Opérations et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "plaisirs-gastronomiques",
+   "nom": "Plaisirs Gastronomiques",
+   "region": "Capitale-Nationale",
+   "ville": "Saint-Augustin-de-Desmaures",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Opérations et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Opérations et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "lm-1947",
+   "nom": "LM 1947",
+   "region": "Capitale-Nationale",
+   "ville": "Quebec City",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Gestion de projets)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Gestion de projets), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "cadre-staffing",
+   "nom": "Cadre Staffing",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Qualité, maintenance et SST)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Qualité, maintenance et SST), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "groupe-honco",
+   "nom": "Groupe Honco",
+   "region": "Chaudière-Appalaches",
+   "ville": "Lévis",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "ashton",
+   "nom": "Ashton",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Finance et comptabilité)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Finance et comptabilité), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "browns-shoes",
+   "nom": "Browns Shoes",
+   "region": "Montréal",
+   "ville": "Montréal et périphérie",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "iceberg-finance",
+   "nom": "Iceberg Finance",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Ingénierie et production)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Ingénierie et production), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "lg2",
+   "nom": "LG2",
+   "region": "Capitale-Nationale",
+   "ville": "Québec",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "akonovia",
+   "nom": "Akonovia",
+   "region": "Montréal",
+   "ville": "Montréal et périphérie",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Génie mécanique)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Génie mécanique), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "philanthropica",
+   "nom": "Philanthropica",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "sheraton-hotels-resorts",
+   "nom": "Sheraton Hotels & Resorts",
+   "region": "Montréal",
+   "ville": "Montréal",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Direction)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Direction), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "greentone",
+   "nom": "Greentone",
+   "region": "Centre-du-Québec",
+   "ville": "Bécancour",
+   "secteur": "À préciser",
+   "decouvert": "2026-12-06",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Taille à confirmer (probablement une PME)",
+    "Recrute des profils spécialisés (Qualité, maintenance et SST)",
+    "Recrute en ce moment : 1 offre en cours dans Sentinelle (Qualité, maintenance et SST), découverte le 2026-12-06"
+   ]
+  },
+  {
+   "id": "omnifab",
+   "nom": "Omnifab",
+   "region": "Mauricie",
+   "ville": "Louiseville",
+   "secteur": "Manufacturier – équipements industriels",
+   "taille": "PME",
+   "type": "Privé",
+   "score": 5,
+   "categorie": "Probable",
+   "raisons": [
+    "PME manufacturière",
+    "Signal d'affaires : agrandissement de 8,3 M$ (novembre 2026)"
+   ],
+   "decouvert": "2026-12-06"
+  },
+  {
+   "id": "troilus-gold",
+   "nom": "Troilus Gold",
+   "region": "Nord-du-Québec",
+   "ville": "Chibougamau",
+   "secteur": "Mines et métallurgie",
+   "taille": "",
+   "type": "Privé",
+   "score": 4,
+   "categorie": "Probable",
+   "raisons": [
+    "Projet minier qui se prépare à la construction (2027)",
+    "Signal d'affaires : entente d'environ 455 M$ pour le parc d'équipements, plus de 1 000 emplois en construction"
+   ],
+   "decouvert": "2026-12-06"
   }
  ]
 }

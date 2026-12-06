@@ -63,7 +63,7 @@ https://ca.indeed.com/jobs?q=<QG ou QE encodé>&l=<Ville>%2C+QC&radius=<r>&lang=
 await new Promise(r=>setTimeout(r,2200));window.__r=[...document.querySelectorAll('a[data-jk]')].map(a=>{const card=a.closest('li')||a.closest('td')||a.parentElement;const co=(card.querySelector('[data-testid="company-name"]')||{}).innerText||'';const lo=(card.querySelector('[data-testid="text-location"]')||{}).innerText||'';return [a.getAttribute('data-jk'),(a.innerText||'').trim().slice(0,60),co.trim().slice(0,40),lo.replace(/, QC.*$/,'').trim()].join('¦')}).filter(s=>!/^(0123|1234|2345|3456|4567|5678|6789|789a|890a|89ab|9abc|abcd|bcde|cdef|0f1e|a1b2|fedc|f1e2)/.test(s));'n='+window.__r.length
 ```
 
-Garder la colonne lieu telle quelle (sans `, QC`) : Indeed écrit « Télétravail hybride à Sherbrooke » ou « Télétravail à Montréal ». `tournee.py` en tire le mode de travail. Ne pas utiliser le filtre « télétravail » d'Indeed (`sc=0kf:attr(...)`) : il renvoie aussi des offres sur place.
+Garder la colonne lieu telle quelle (sans `, QC`) : Indeed écrit « Télétravail hybride à Sherbrooke » ou « Télétravail à Montréal » (parfois en anglais : « Hybrid work in Sherbrooke », « Remote in Montréal », reconnu depuis le 6 décembre 2026). `tournee.py` en tire le mode de travail. Ne pas utiliser le filtre « télétravail » d'Indeed (`sc=0kf:attr(...)`) : il renvoie aussi des offres sur place.
 
 Lire ensuite le résultat par tranches : `window.__r.slice(0,8).join('\n')`, puis `slice(8,16)`. Les sorties de plus de 1000 caractères sont tronquées. Les identifiants en suite hexadécimale (abcdef0123…) sont des leurres, il faut les ignorer.
 
