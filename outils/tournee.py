@@ -17,9 +17,10 @@ Format de brut.txt (un champ par ¦) :
 
 Règles des offres terminées :
   - confirmée fermée en ouvrant l'offre (commande fermer)      -> « terminee » avec la date
-  - ni revue ni confirmée ouverte depuis 30 jours              -> « terminee » (probablement fermée)
+  - ni revue ni confirmée ouverte depuis 30 jours              -> « vieille » (affichée « Plus de 30 jours », pas terminée)
+  - Frédérique peut aussi marquer une offre terminée sur le site (gardé dans son navigateur)
   - publiée il y a plus de 60 jours                            -> retirée (hors de la fenêtre suivie)
-  - terminée depuis plus de 30 jours                           -> retirée
+  - terminée, ou « vieille », depuis plus de 30 jours          -> retirée
 """
 import json, os, re, sys, datetime
 sys.path.insert(0, os.path.dirname(__file__))
@@ -101,10 +102,16 @@ def menage(d):
             o["dateApprox"] = "Moins de 7 jours" if (jours(o["publieLe"]) or 99) < 7 else "Plus de 7 jours"
         a = jours(o.get("publieLe"))
         if a is not None and a > 60: continue
+        if o.get("termineeRaison") == "Introuvable depuis 30 jours":  # ancienne règle : seulement « vieille »
+            o["vieille"] = o.pop("terminee"); o.pop("termineeRaison")
         if o.get("terminee"):
             if (now.date() - datetime.date.fromisoformat(o["terminee"])).days > 30: continue
         elif (now.date() - datetime.date.fromisoformat(o["vuLe"])).days >= 30:
-            o["terminee"] = AUJ; o["termineeRaison"] = "Introuvable depuis 30 jours"
+            # Pas revue depuis 30 jours : souvent encore ouverte (10 sur 10 vérifiées le 6 déc. 2026), donc pas « terminée »
+            o.setdefault("vieille", AUJ)
+            if (now.date() - datetime.date.fromisoformat(o["vieille"])).days > 30: continue
+        else:
+            o.pop("vieille", None)
         garde.append(o)
     d["offres"] = sorted(garde, key=lambda o: o.get("publieLe") or "", reverse=True)
 
@@ -163,7 +170,7 @@ def fusion(brut, frais_f=None):
         ex = par_id.get(k) or par_cle.get(cle(o))
         if ex:
             revues += 1
-            ex.pop("terminee", None); ex.pop("termineeRaison", None)
+            ex.pop("terminee", None); ex.pop("termineeRaison", None); ex.pop("vieille", None)
             if approx: o["dateApprox"] = "x"
             fusionner_dans(ex, o); ex["vuLe"] = AUJ
             if mode: ex["modalite"] = mode

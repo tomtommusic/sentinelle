@@ -150,6 +150,8 @@ a.tag:hover { border-color: var(--orange); color: var(--orange); }
 .haut-droite { display: flex; align-items: center; gap: 10px; }
 .termine { border: 1px dashed var(--muted); color: var(--muted); border-radius: 99px; padding: 1px 10px; font-size: 12px; font-weight: 700; }
 .carte.fermee { opacity: .62; }
+.vieux { border: 1px dashed var(--muted); color: var(--muted); border-radius: 99px; padding: 1px 10px; font-size: 12px; font-weight: 600; }
+.js-term { cursor: pointer; font: inherit; font-size: 13px; }
 .nouveau { border: 1px solid var(--orange); color: var(--orange); background: var(--orange-soft); border-radius: 99px; padding: 1px 10px; font-size: 12px; font-weight: 700; }
 .coeur { background: none; border: 0; color: var(--muted); cursor: pointer; padding: 4px; display: grid; }
 .coeur svg { width: 22px; height: 22px; }
@@ -487,7 +489,7 @@ function filtrer() {
     if (TELE && TELE !== "tous" && o.modalite !== TELE) return false;
     if (state.favSeul && !n.favori) return false;
     if (estExclue(o.entreprise)) return false;
-    if (o.terminee && !$("voirTerm").checked) return false;
+    if (estTerminee(o) && !$("voirTerm").checked) return false;
     if (fen.length && !o.perso) { const h = age(o.publieLe).h; if (!fen.some(([a, b]) => h >= a && h <= b)) return false; }
     if (reg && o.region !== reg && !(o.autresRegions || []).includes(reg)) return false;
     if (dom && o.domaine !== dom) return false;
@@ -513,8 +515,13 @@ function carte(o) {
   if (sureUrl(e.linkedinUrl)) c.push(`<span><b>LinkedIn</b> <a href="${esc(e.linkedinUrl)}" target="_blank" rel="noopener">page de l'entreprise</a></span>`);
   const r = o.recruteur && o.recruteur.nom ? `<span>${ico("i-recruteur")}${sureUrl(o.recruteur.profilUrl) ? `<a href="${esc(o.recruteur.profilUrl)}" target="_blank" rel="noopener">${esc(o.recruteur.nom)}</a>` : esc(o.recruteur.nom)}${o.recruteur.titre ? ` · ${esc(o.recruteur.titre)}` : ""}</span>` : "";
   const statut = n.statut && n.statut !== "nouveau" ? ` · <b>${esc(STATUTS[n.statut])}</b>` : "";
-  const fin = o.terminee ? new Date(o.terminee + "T12:00:00").toLocaleDateString("fr-CA", { day: "numeric", month: "long" }) : "";
-  return `<article class="carte${o.terminee ? " fermee" : ""}">
+  const term = estTerminee(o), parToi = !o.terminee && !!n.terminee;
+  const fin = term ? new Date(term + "T12:00:00").toLocaleDateString("fr-CA", { day: "numeric", month: "long" }) : "";
+  const badge = term ? `<span class="termine" title="${esc(parToi ? "Marquée terminée par toi" : o.termineeRaison || "")}">Terminée le ${esc(fin)}</span>`
+    : o.vieille ? `<span class="vieux" title="Pas revue dans nos recherches depuis 30 jours. Elle est souvent encore ouverte : vérifie-la, puis marque-la terminée si elle est fermée.">Plus de 30 jours</span>`
+    : a.h <= 24 && !a.approx ? `<span class="nouveau">Nouveau</span>` : "";
+  const btnTerm = o.terminee ? "" : `<button class="tag js-term" type="button" data-id="${esc(o.id)}">${parToi ? "Rouvrir l'offre" : "Marquer terminée"}</button>`;
+  return `<article class="carte${term ? " fermee" : ""}">
     <div class="logo" aria-hidden="true">${esc((o.entreprise || "?").trim().charAt(0).toUpperCase())}</div>
     <div style="min-width:0">
       <h3>${sureUrl(o.urlOffre) ? `<a href="${esc(o.urlOffre)}" target="_blank" rel="noopener">${esc(o.titre)}</a>` : esc(o.titre)}</h3>
@@ -522,7 +529,7 @@ function carte(o) {
     </div>
     <div class="droite">
       <div class="haut-droite">
-        ${o.terminee ? `<span class="termine" title="${esc(o.termineeRaison || "")}">Terminée le ${esc(fin)}</span>` : a.h <= 24 && !a.approx ? `<span class="nouveau">Nouveau</span>` : ""}
+        ${badge}
         <button class="exclure js-excl" type="button" data-cie="${esc(o.entreprise)}" title="Exclure cette entreprise" aria-label="Exclure ${esc(o.entreprise)} des résultats">${ico("i-exclure")}</button>
         <button class="coeur js-fav" type="button" data-id="${esc(o.id)}" aria-pressed="${!!n.favori}" aria-label="${n.favori ? "Retirer des favoris" : "Ajouter aux favoris"}">${ico("i-coeur")}</button>
       </div>
@@ -534,7 +541,7 @@ function carte(o) {
         ${o.modalite ? `<span>${ico("i-malette")}${esc(o.modalite)}</span>` : ""}
         ${r}
       </div>
-      <div class="tags">${o.domaine ? `<span class="tag">${esc(o.domaine)}</span>` : ""}${o.secteur ? `<span class="tag">${esc(o.secteur)}</span>` : ""}${o.perso ? `<span class="tag perso">Ajoutée par toi${o.origine ? " · " + esc(o.origine) : ""}</span>${sureUrl(o.urlOffre) ? `<a class="tag" href="${esc(o.urlOffre)}" target="_blank" rel="noopener">Voir l'offre</a>` : ""}<button class="tag js-retirer" type="button" data-id="${esc(o.id)}" style="cursor:pointer">Retirer</button>` : liensSources(o)}</div>
+      <div class="tags">${o.domaine ? `<span class="tag">${esc(o.domaine)}</span>` : ""}${o.secteur ? `<span class="tag">${esc(o.secteur)}</span>` : ""}${o.perso ? `<span class="tag perso">Ajoutée par toi${o.origine ? " · " + esc(o.origine) : ""}</span>${sureUrl(o.urlOffre) ? `<a class="tag" href="${esc(o.urlOffre)}" target="_blank" rel="noopener">Voir l'offre</a>` : ""}<button class="tag js-retirer" type="button" data-id="${esc(o.id)}" style="cursor:pointer">Retirer</button>` : liensSources(o)}${btnTerm}</div>
       ${liensCandidats(o)}
       <details class="suivi">
         <summary>Coordonnées et suivi${statut}</summary>
@@ -554,7 +561,7 @@ function carte(o) {
 function render() {
   const { offres, notes, meta } = state;
   if (meta && meta.date) $("veille").innerHTML = `Dernière tournée : <b>${esc(dateCourte(meta.date))}</b>${meta.regions ? ` · ${esc(meta.regions)}` : ""}`;
-  { const nt = offres.filter(o => o.terminee).length; $("nbTerm").textContent = nt ? `(${nt})` : "(aucune)"; }
+  { const nt = offres.filter(estTerminee).length; $("nbTerm").textContent = nt ? `(${nt})` : "(aucune)"; }
   remplirSelect("region", [...new Set(offres.map(o => o.region).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr")), "Toutes les régions");
   remplirSelect("domaine", [...new Set(offres.map(o => o.domaine).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr")), "Tous les domaines");
   remplirSelect("secteur", [...new Set(offres.map(o => o.secteur).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr")), "Tous les secteurs");
@@ -595,6 +602,8 @@ function render() {
 
 // Notes, statuts et favoris : gardés dans ce navigateur
 const CLE_NOTES = "sentinelle-notes";
+// Terminée : confirmée par la tournée (o.terminee) ou marquée par Frédérique sur cet appareil (notes[id].terminee)
+function estTerminee(o) { return o.terminee || (state.notes[o.id] || {}).terminee || ""; }
 function chargerNotes() { try { state.notes = JSON.parse(localStorage.getItem(CLE_NOTES) || "{}") || {}; } catch { state.notes = {}; } }
 function ecrireNotes() {
   try { localStorage.setItem(CLE_NOTES, JSON.stringify(state.notes)); return true; }
@@ -635,6 +644,14 @@ document.addEventListener("click", (ev) => {
   if (rb) { exclues.delete(rb.dataset.k); ecrireExclues(); renderExclues(); render(); return; }
 });
 document.addEventListener("click", (ev) => {
+  const tb = ev.target.closest(".js-term");
+  if (tb) {
+    const id = tb.dataset.id, avant = (state.notes[id] || {}).terminee || "";
+    const auj = new Date().toLocaleDateString("en-CA");
+    sauver(id, { terminee: avant ? "" : auj }); render();
+    state.annuler = () => { sauver(id, { terminee: avant }); render(); };
+    montrerToast(avant ? "Offre rouverte." : "Offre marquée terminée. Elle est cachée sauf si « Afficher aussi les offres terminées » est coché."); return;
+  }
   const b = ev.target.closest(".js-fav");
   if (b) { const id = b.dataset.id; sauver(id, { favori: !(state.notes[id] || {}).favori }); render(); }
 });

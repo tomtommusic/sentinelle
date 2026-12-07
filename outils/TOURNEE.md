@@ -160,11 +160,11 @@ La commande ajoute les nouvelles offres, met à jour celles qui ont été revues
    ```
 
 Règles automatiques, appliquées à chaque enregistrement :
-- une offre ni revue ni confirmée ouverte depuis 30 jours devient « terminée ». Les recherches ne montrent que les premières pages : une offre absente des résultats n'est pas forcément fermée, d'où la vérification de l'étape 7, à faire chaque jour sur les 40 offres les plus anciennement vues;
+- une offre ni revue ni confirmée ouverte depuis 30 jours n'est PAS terminée : elle reste affichée avec la mention « Plus de 30 jours » (le 6 décembre 2026, les 10 vérifiées étaient toutes encore ouvertes). Les recherches ne montrent que les premières pages : une offre absente des résultats n'est pas forcément fermée, d'où la vérification de l'étape 7, à faire chaque jour sur les 40 offres les plus anciennement vues;
 - une offre publiée il y a plus de 60 jours est retirée;
-- une offre terminée depuis plus de 30 jours est retirée.
+- une offre terminée, ou « Plus de 30 jours », depuis plus de 30 jours est retirée.
 
-Dans Sentinelle, les offres terminées sont cachées par défaut. Une case à cocher permet de les afficher, avec la mention « Terminée le … ».
+Dans Sentinelle, les offres terminées sont cachées par défaut. Une case à cocher permet de les afficher, avec la mention « Terminée le … ». Frédérique peut aussi marquer elle-même une offre terminée (bouton « Marquer terminée », annulable avec « Rouvrir l'offre »); c'est gardé dans son navigateur.
 
 ## 8. Prospects, publication et compte rendu
 
