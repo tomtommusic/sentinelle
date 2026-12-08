@@ -2,6 +2,9 @@
 
 Ce document décrit la tournée automatique du matin (lundi au vendredi). Elle se fait dans le Chrome de l'ordinateur où l'extension Claude est installée et où les sessions LinkedIn et Indeed sont ouvertes.
 
+
+**Scripts du navigateur :** les versions qui s'accumulent d'une page à l'autre (Indeed, LinkedIn, Google pour les candidats) sont dans `outils/navigateur/`, avec la façon de les réinstaller.
+
 ## 0. Préparation
 
 1. Cloner le dépôt `tomtommusic/sentinelle` (ou faire `git pull`), puis travailler dans un dossier de travail à part pour les fichiers bruts (`brut.txt`, `frais.txt`, `fermees.txt`, `ouvertes.txt`). Ces fichiers ne vont pas dans le dépôt.
