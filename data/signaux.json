@@ -1,7 +1,28 @@
 {
- "miseAJour": "2026-12-06",
+ "miseAJour": "2026-12-17",
  "explication": "Nouvelles publiques (agrandissements, nouvelles usines, acquisitions, campagnes d'embauche) qui annoncent des besoins de recrutement avant l'affichage des postes.",
  "signaux": [
+  {
+   "id": "beaudoin-2026-12",
+   "date": "2026-12-11",
+   "entreprise": "Julien Beaudoin Ltée (Beaudoin)",
+   "ville": "Daveluyville",
+   "region": "Centre-du-Québec",
+   "type": "Acquisition",
+   "titre": "Cinq employés rachètent le fabricant de bases de lit Beaudoin",
+   "resume": "Relève interne appuyée par 10,4 M$ d'Investissement Québec (et un montant équivalent de BDC). Les nouveaux propriétaires veulent poursuivre la croissance.",
+   "montant": "10,4 M$ (IQ) + BDC",
+   "emplois": "",
+   "echeance": "En cours",
+   "force": "Moyen",
+   "angle": "Les repreneurs se partagent la direction (administration, opérations, ventes, marketing) : besoins probables en finance (contrôleur) et en supervision de production pendant la transition.",
+   "sources": [
+    {
+     "nom": "Gouvernement du Québec",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/une-nouvelle-generation-dentrepreneurs-prend-la-releve-de-beaudoin-73491"
+    }
+   ]
+  },
   {
    "id": "omnifab-2026-11",
    "date": "2026-11-30",
